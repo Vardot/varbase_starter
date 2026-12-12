@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.15] - 2026-12-13
+### Changed
+- Require Varbase Theme - Bootstrap 5 5.0.17 or later, which loads jQuery before the Better Exposed Filters auto-submit script on Drupal 11.5 ([#3646025](https://www.drupal.org/i/3646025)).
+
+### Fixed
+- Install fails with Editoria11y 3.x: hold drupal_cms_accessibility_tools at ~2.2.0 until the Canvas components move to the new views ([#3639424](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639424)).
+- CI: drupal/cms 2.3.0 unpacks the recipe under test, so the install job fails ([#3639426](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639426)).
+
 ## [1.0.14] - 2026-11-27
 ### Fixed
 - Install fails on Drupal 11.5: the Navigation Shortcuts Canvas component needs the removed navigation_shortcuts block ([#3639422](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639422)).
@@ -274,7 +282,8 @@ Use 1.0.0-rc2 instead.
 ### Added
 - Initial release of the Varbase Starter recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.14...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.15...1.0.x
+[1.0.15]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.14...1.0.15
 [1.0.14]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.13...1.0.14
 [1.0.13]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.12...1.0.13
 [1.0.12]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.11...1.0.12
