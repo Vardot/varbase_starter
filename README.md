@@ -31,6 +31,46 @@ This recipe bundles:
 - Contact form: Modal confirmation
 - Page menus: Main, Footer, Utility
 
+## Install on Drupal CMS
+
+```bash
+composer create-project drupal/cms PROJECT_DIR_NAME
+cd PROJECT_DIR_NAME
+composer require drupal/varbase_starter
+```
+
+The `1.0.x-dev` branch needs dev stability first; tagged releases do not:
+
+```bash
+composer config minimum-stability dev
+composer config prefer-stable true
+composer require drupal/varbase_starter:1.0.x-dev
+```
+
+Then install the site in the browser and choose **Varbase Starter** in the *Choose a site template* step,
+or with Drush:
+
+```bash
+vendor/bin/drush site:install recipes/varbase_starter \
+  --db-url=mysql://USER:PASSWORD@HOST/DATABASE
+```
+
+## After install
+
+Persistent Login (from Varbase Users Base) needs a session cookie lifetime of 0, or the status
+report shows a *Session cookie lifetime* error. A recipe cannot set this. Copy
+`web/sites/default/default.services.yml` to `web/sites/default/services.yml` if it does not exist,
+and set:
+
+```yaml
+parameters:
+  session.storage.options:
+    cookie_lifetime: 0
+```
+
+Keep the other `session.storage.options` keys: this parameter replaces core's whole set. Then
+rebuild the cache with `vendor/bin/drush cache:rebuild`.
+
 ## Brand kit
 
 Content editors and content admins can restyle the whole site from Canvas > Brand kit.
