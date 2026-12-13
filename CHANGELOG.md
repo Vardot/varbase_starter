@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Fixed
+- Install fails with Editoria11y 3 (`drupal_cms_accessibility_tools` 2.3.0): drop the Canvas
+  components for Editoria11y 2's dashboard views, make their config actions optional, hide
+  Editoria11y 3's dashboard blocks from the Canvas library the same way, and lift the `~2.2.0`
+  hold on `drupal/drupal_cms_accessibility_tools` back to `^2`
+  ([#3639427](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639427)).
 
 ## [1.0.15] - 2026-12-13
 ### Changed
