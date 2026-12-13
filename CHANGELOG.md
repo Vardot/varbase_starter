@@ -6,12 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.0.16] - 2026-12-13
 ### Fixed
 - Install fails with Editoria11y 3 (`drupal_cms_accessibility_tools` 2.3.0): drop the Canvas
   components for Editoria11y 2's dashboard views, make their config actions optional, hide
   Editoria11y 3's dashboard blocks from the Canvas library the same way, and lift the `~2.2.0`
   hold on `drupal/drupal_cms_accessibility_tools` back to `^2`
   ([#3639427](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639427)).
+
+### Documentation
+- Document installing on Drupal CMS and the Persistent Login session setting ([#3639428](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639428)).
 
 ## [1.0.15] - 2026-12-13
 ### Changed
@@ -288,7 +293,8 @@ Use 1.0.0-rc2 instead.
 ### Added
 - Initial release of the Varbase Starter recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.15...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.16...1.0.x
+[1.0.16]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.15...1.0.16
 [1.0.15]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.14...1.0.15
 [1.0.14]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.13...1.0.14
 [1.0.13]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.12...1.0.13
