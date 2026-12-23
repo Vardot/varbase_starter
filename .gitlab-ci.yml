@@ -23,11 +23,6 @@
 #            site:install / npm install per job.
 # report   - merge every bucket's cucumber JSON into one HTML + PDF report.
 #
-# The install and test jobs are `allow_failure: true` until composer resolves
-# on Drupal 12 (no Drupal 12 release yet of the drupal_cms_* recipes,
-# recipe_installer_kit, or the pending Varbase base recipe 1.1.x lines). Set them
-# back to `false` then: a skipped suite must never report green.
-#
 # = Automated Functional Acceptance Testing (varbase-e2e) =
 ################################################################################
 
@@ -330,7 +325,7 @@ workflow:
     - composer global require --no-interaction --no-progress mglaman/composer-drupal-lenient:^2.0
     - composer config allow-plugins.mglaman/composer-drupal-lenient true
     - composer require mglaman/composer-drupal-lenient:^2.0 --no-update
-    - curl -fsSL "https://git.drupalcode.org/project/varbase_project/-/raw/3638923-switch-to-drupal-12/composer.json" -o /tmp/varbase_project.composer.json
+    - curl -fsSL "https://git.drupalcode.org/project/varbase_project/-/raw/11.1.x/composer.json" -o /tmp/varbase_project.composer.json
     - |
       composer config --json extra.drupal-lenient.allowed-list "$(php -r 'echo json_encode(json_decode(file_get_contents("/tmp/varbase_project.composer.json"), TRUE)["extra"]["drupal-lenient"]["allowed-list"]);')"
     - composer config --json extra.enable-patching true
@@ -594,8 +589,6 @@ workflow:
     paths:
       - cmssite/composer.json
       - varbase-starter-db.sqlite.gz
-  # Blocked upstream until composer resolves on Drupal 12; see the header.
-  allow_failure: true
 
 # = Smoke canary = a single fast pre-flight test that does the same runtime-only
 # restore and drives ONE assertion-free suite (the 01-00 warm-up: visit every
@@ -645,8 +638,6 @@ workflow:
     - sleep 8
     - cd "$CI_PROJECT_DIR"
     - FEATURES="${FEATURES_GLOB}" VARBASE_E2E_REPORT_DISABLE=1 CUCUMBER_JSON="${CUCUMBER_JSON}" ./node_modules/.bin/cucumber-js --config cucumber.js --tags "not @wip"
-  # Blocked upstream until composer resolves on Drupal 12; see the header.
-  allow_failure: true
 
 # = Automated Functional Acceptance Testing (varbase-e2e) - one parallel job per
 # feature bucket. Restores the built site + DB dump from 🧩 Drupal CMS - Varbase Starter.
@@ -745,8 +736,6 @@ workflow:
         --out  "tests/reports/${REPORT}.html"
         --format all
         --pdf-out "tests/reports/${REPORT}.pdf" || true
-  # Blocked upstream until composer resolves on Drupal 12; see the header.
-  allow_failure: true
 
 # = report = merge every matrix job's cucumber JSON into one combined report.
 "📊 Create reports":
