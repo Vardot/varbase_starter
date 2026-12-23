@@ -639,7 +639,9 @@ workflow:
     - mkdir -p $WEB_ROOT/sites/default/files && gunzip -c $CI_PROJECT_DIR/varbase-starter-db.sqlite.gz > $WEB_ROOT/sites/default/files/.sqlite
     - $DR cache:rebuild
   script:
-    - PHP_CLI_SERVER_WORKERS=8 $DR server --host 127.0.0.1 --port 8888 --suppress-login > $CI_PROJECT_DIR/runserver.log 2>&1 &
+    # Not "dr server": its boot does not load the .module files, and it stops
+    # on a procedural hook_entity_type_build() (Inline Entity Form). See #3639431.
+    - (cd "$WEB_ROOT" && PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:8888 .ht.router.php > "$CI_PROJECT_DIR/runserver.log" 2>&1 &)
     - sleep 8
     - cd "$CI_PROJECT_DIR"
     - FEATURES="${FEATURES_GLOB}" VARBASE_E2E_REPORT_DISABLE=1 CUCUMBER_JSON="${CUCUMBER_JSON}" ./node_modules/.bin/cucumber-js --config cucumber.js --tags "not @wip"
@@ -728,7 +730,9 @@ workflow:
     - $DR cache:rebuild
   script:
     # Serve the restored site (parallel workers for the Canvas editor mounts).
-    - PHP_CLI_SERVER_WORKERS=8 $DR server --host 127.0.0.1 --port 8888 --suppress-login > $CI_PROJECT_DIR/runserver.log 2>&1 &
+    # Not "dr server": its boot does not load the .module files, and it stops
+    # on a procedural hook_entity_type_build() (Inline Entity Form). See #3639431.
+    - (cd "$WEB_ROOT" && PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:8888 .ht.router.php > "$CI_PROJECT_DIR/runserver.log" 2>&1 &)
     - sleep 8
     - cd "$CI_PROJECT_DIR"
     # One feature bucket per matrix job. cucumber.js reads FEATURES.
