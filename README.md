@@ -1,11 +1,15 @@
 [![Varbase](https://raw.githubusercontent.com/Vardot/varbase/11.0.x/images/varbase-logo.png)](https://www.drupal.org/project/varbase)
 
 # Varbase Starter
-[![pipeline status](https://git.drupalcode.org/project/varbase_starter/badges/1.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_starter/-/pipelines)
+[![pipeline status](https://git.drupalcode.org/project/varbase_starter/badges/2.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_starter/-/pipelines)
 [![Varbase Starter](https://img.shields.io/badge/Varbase%20Starter-1.0.x--dev-0d6efc?labelColor=001d38&style=flat-square)](https://git.drupalcode.org/project/varbase_starter/-/pipelines?ref=1.0.x)
 [![Automated Functional Testing](https://git.drupalcode.org/project/varbase_project/badges/11.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_project/-/pipelines)
 
 A starter site template recipe for Varbase, providing a modern recipe-first approach to initializing Varbase sites.
+
+> **2.0.x is the Drupal 12 line** (`2.0.x-dev`, no release yet). Use 1.0.x on Drupal 11.
+> Drupal CMS and the Drupal CMS recipes have no Drupal 12 release yet, so 2.0.x installs on
+> `drupal/recommended-project:^12` once its dependencies resolve.
 
 ## Overview
 
@@ -31,28 +35,27 @@ This recipe bundles:
 - Contact form: Modal confirmation
 - Page menus: Main, Footer, Utility
 
-## Install on Drupal CMS
+## Install on Drupal 12
 
 ```bash
-composer create-project drupal/cms PROJECT_DIR_NAME
+composer create-project drupal/recommended-project:^12 PROJECT_DIR_NAME
 cd PROJECT_DIR_NAME
-composer require drupal/varbase_starter
+composer require drupal/varbase_starter:2.0.x-dev
 ```
 
-The `1.0.x-dev` branch needs dev stability first; tagged releases do not:
+The `2.0.x-dev` branch needs dev stability first; tagged releases do not:
 
 ```bash
 composer config minimum-stability dev
 composer config prefer-stable true
-composer require drupal/varbase_starter:1.0.x-dev
+composer require drupal/varbase_starter:2.0.x-dev
 ```
 
 Then install the site in the browser and choose **Varbase Starter** in the *Choose a site template* step,
-or with Drush:
+or with core's `dr` (SQLite):
 
 ```bash
-vendor/bin/drush site:install recipes/varbase_starter \
-  --db-url=mysql://USER:PASSWORD@HOST/DATABASE
+vendor/bin/dr install "$PWD/recipes/varbase_starter"
 ```
 
 ## After install
@@ -69,7 +72,7 @@ parameters:
 ```
 
 Keep the other `session.storage.options` keys: this parameter replaces core's whole set. Then
-rebuild the cache with `vendor/bin/drush cache:rebuild`.
+rebuild the cache with `vendor/bin/dr cache:rebuild`.
 
 ## Brand kit
 

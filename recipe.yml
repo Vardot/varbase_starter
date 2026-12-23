@@ -38,7 +38,7 @@ config:
     # the templates, patterns and regions pin. Keep the English version beside
     # it as an older version. Only blocks whose label is translated.
     canvas.component.block.system_branding_block:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.7d528e00f56b3abf:
           settings:
             default_settings:
@@ -52,7 +52,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.system_breadcrumb_block:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.0d7e961dd03aa710:
           settings:
             default_settings:
@@ -63,7 +63,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.views_block.blog-latest:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.c336f6157683ac13:
           settings:
             default_settings:
@@ -77,7 +77,7 @@ config:
           fallback_metadata:
             slot_definitions: null
     canvas.component.block.webform_block:
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.b5dca6ca0519bf1b:
           settings:
             default_settings:
@@ -331,7 +331,7 @@ config:
     # confirmation throws inside the component and renders as an error. Submit
     # normally and confirm inline, in place of the form.
     webform.webform.business_contact:
-      simpleConfigUpdate:
+      setProperties:
         settings.ajax: false
         settings.confirmation_type: inline
         settings.confirmation_message: 'Thank you for contacting us. We will get back to you soon.'
@@ -720,7 +720,7 @@ config:
         source_local_id: 'views_exposed_filter_block:search-block_1'
       # Canvas may have made it already, labelled in the install language: keep
       # the English version, as at the top.
-      simpleConfigUpdate:
+      setProperties:
         versioned_properties.abd3c7419d413cec:
           settings:
             default_settings:

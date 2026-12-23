@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Drupal 12 config actions: `setProperties` instead of `simpleConfigUpdate` on config entities (the five Canvas block components and the `business_contact` webform).
+
 ## [1.0.16] - 2026-12-13
 ### Fixed
 - Install fails with Editoria11y 3 (`drupal_cms_accessibility_tools` 2.3.0): drop the Canvas
