@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.17] - 2026-12-28
+### Fixed
+- A visit during the installation no longer leaves the new site on an HTTP 500 until the caches are rebuilt:
+  Varbase Recipes 1.0.4 clears the caches at the end
+  ([#3622124](https://git.drupalcode.org/project/varbase_starter/-/work_items/3622124), [#3638954](https://git.drupalcode.org/project/varbase_recipes/-/work_items/3638954)).
+- A new site on Drupal CMS no longer shows errors in the status report: supported ImageMagick, Sophron and
+  CKEditor Media Resize releases, and the session cookie lifetime that Persistent Login needs
+  ([#3636078](https://git.drupalcode.org/project/varbase_performance_base/-/work_items/3636078), [#3634041](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634041)).
+- Images show on a server without ImageMagick ([#3636075](https://git.drupalcode.org/project/varbase_performance_base/-/work_items/3636075)).
+- The reason of a form error shows under the field again ([#3649819](https://www.drupal.org/i/3649819)).
+### Changed
+- Remove the manual session cookie step from the README ([#3639432](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639432)).
+- Require Varbase Admin Base 1.0.10, Varbase Performance Base 1.0.3 and Vartheme BS5 5.0.18.
+
 ## [1.0.16] - 2026-12-13
 ### Fixed
 - Install fails with Editoria11y 3 (`drupal_cms_accessibility_tools` 2.3.0): drop the Canvas
@@ -293,7 +307,8 @@ Use 1.0.0-rc2 instead.
 ### Added
 - Initial release of the Varbase Starter recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.16...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.17...1.0.x
+[1.0.17]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.16...1.0.17
 [1.0.16]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.15...1.0.16
 [1.0.15]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.14...1.0.15
 [1.0.14]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.13...1.0.14
