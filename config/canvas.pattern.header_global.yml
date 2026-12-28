@@ -5,6 +5,7 @@ dependencies:
     - canvas.component.block.system_branding_block
     - canvas.component.block.system_menu_block.main
     - canvas.component.sdc.vartheme_bs5.group
+    - canvas.component.sdc.vartheme_bs5.icon-toggle
     - canvas.component.sdc.vartheme_bs5.section
   module:
     - options
@@ -62,3 +63,16 @@ component_tree:
       level: 1
       depth: 3
       expand_all_items: true
+  4b8e91f4-73e2-4183-bd55-9de90808df45:
+    parent_uuid: beaafff9-6dea-49e0-b737-08344d044c35
+    slot: content
+    uuid: 4b8e91f4-73e2-4183-bd55-9de90808df45
+    component_id: sdc.vartheme_bs5.icon-toggle
+    component_version: c42c2d3c773c4f6c
+    inputs:
+      icon: search
+      label: Search
+      open_label: 'Close search'
+      placement: end
+      panel: bar
+      expand_in_editor: true

@@ -196,7 +196,7 @@ component_tree:
     component_id: sdc.vartheme_bs5.heading
     component_version: 0889e2ce906c3164
     inputs:
-      heading_text: 'Mobile Responsiveness'
+      heading_text: 'Responsive Design'
       level: 3
     label: Heading
   37ad87b7-9467-4cda-a394-1377a61c479e:

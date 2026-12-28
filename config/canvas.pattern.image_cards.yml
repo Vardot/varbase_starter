@@ -99,7 +99,7 @@ component_tree:
     component_version: 20b07c548b4cf729
     inputs:
       media:
-        target_id: '15'
+        target_id: '13'
     label: Image
   1967964b-cdbd-43a3-8907-5bab8ac05509:
     parent_uuid: 1f651f07-475a-418f-beee-42f6fcf7c121
@@ -191,7 +191,7 @@ component_tree:
     component_version: 20b07c548b4cf729
     inputs:
       media:
-        target_id: '14'
+        target_id: '28'
     label: Image
   a1334300-831a-4592-9152-7cbfc6b6a400:
     parent_uuid: 611f83d7-3b1c-411a-9cc4-17d5616caec8
@@ -237,7 +237,7 @@ component_tree:
     component_version: 20b07c548b4cf729
     inputs:
       media:
-        target_id: '28'
+        target_id: '15'
     label: Image
   546a626b-f136-4d7a-b6e1-f64d0b645959:
     parent_uuid: 1d7a48f3-ad37-46f9-8ebc-081a3137cb38

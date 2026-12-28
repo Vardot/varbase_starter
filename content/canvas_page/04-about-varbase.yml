@@ -12,8 +12,8 @@ _meta:
     29e1d4c3-4817-5921-972d-0a276e6f9b19: media
     9adc6fbf-e17a-5869-ad75-1b65f09b106c: file
     5fb606b9-9b43-54e7-9bf4-357a3360993d: media
-    b9309646-f2ca-5c0d-8f2b-6e99da354e87: file
-    1fbeced8-3376-5027-a8df-67d07c1352e3: media
+    e1261c3b-599d-58fc-9838-1c81975802a3: file
+    1955c46d-6f86-50a7-880a-fa8d434c5abb: media
     2652f6cd-284e-5598-8d07-2242cad1c3e5: file
     70e666ba-6af5-5456-bf74-13c53e653fb5: media
     8cd271e8-6372-44c4-a525-c8f313514f27: file
@@ -230,7 +230,7 @@ default:
       inputs:
         media:
           CANVAS_ENTITY_REFERENCE:
-            target_uuid: 29e1d4c3-4817-5921-972d-0a276e6f9b19
+            target_uuid: 1955c46d-6f86-50a7-880a-fa8d434c5abb
             target_type: media
     -
       parent_uuid: 0c6182f5-97c2-4bd2-bc85-81c489c206eb
@@ -310,7 +310,7 @@ default:
       inputs:
         media:
           CANVAS_ENTITY_REFERENCE:
-            target_uuid: 1fbeced8-3376-5027-a8df-67d07c1352e3
+            target_uuid: 70e666ba-6af5-5456-bf74-13c53e653fb5
             target_type: media
     -
       parent_uuid: 7381e5ea-2f24-4428-ba88-e32837fd1de1
@@ -350,7 +350,7 @@ default:
       inputs:
         media:
           CANVAS_ENTITY_REFERENCE:
-            target_uuid: 70e666ba-6af5-5456-bf74-13c53e653fb5
+            target_uuid: 29e1d4c3-4817-5921-972d-0a276e6f9b19
             target_type: media
     -
       parent_uuid: d3585e00-54d6-44e1-8646-d8052b73b76e
@@ -776,7 +776,7 @@ default:
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
-          value: '<p>However, if you need professional support for implementation, customization, training, or hosted management, please contact Vardot at <a href="https://www.vardot.com/contact">https://www.vardot.com/contact</a></p>'
+          value: '<p>However, if you need professional support for implementation, customization, training, or hosted management, please <a href="https://www.vardot.com/contact">contact Vardot</a>.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-subtle-text

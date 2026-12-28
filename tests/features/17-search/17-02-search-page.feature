@@ -77,7 +77,7 @@ Feature: Search - The search page
       And I wait until the URL contains "keywords=security"
      Then the url should match "published=4"
 
-  @wip @check @local @development @staging @production
+  @check @local @development @staging @production
   Scenario: Check a new keyword keeps the ticked tag
     Given I am an anonymous user
      When I go to "/search?keywords=varbase&f[0]=tags:SEO"
@@ -94,6 +94,13 @@ Feature: Search - The search page
       And I wait until the URL contains "page=1"
      Then the url should match "keywords=the"
       And I should see text matching "Displaying 11 - \d+ of \d+ results"
+
+  # Many results share one relevance. Without a second order they would move
+  # between the pages: some shown twice, others never.
+  @check @local @development
+  Scenario: Check every result is on one page of the results only
+    Given I am an anonymous user
+     Then no ".view-display-id-results_block .view-content a" link should be on two pages of "/search?keywords=the"
 
   @check @local @development @staging @production
   Scenario: Check a query that matches nothing says so and keeps the query

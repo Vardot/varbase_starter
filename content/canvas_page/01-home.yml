@@ -299,7 +299,7 @@ default:
       component_id: sdc.vartheme_bs5.heading
       inputs:
         level: 3
-        heading_text: 'Mobile Responsiveness'
+        heading_text: 'Responsive Design'
     -
       parent_uuid: 1f09e83e-a0d7-4de0-ad79-2bbdcc2968a6
       slot: content
