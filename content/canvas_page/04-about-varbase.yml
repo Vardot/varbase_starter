@@ -168,7 +168,7 @@ default:
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
-          value: '<p>Varbase has successfully delivered over 200 digital experience projects for global brands and international enterprises that need the best Drupal 10 web development and design capabilities for their custom and complex technical requirements.</p>'
+          value: '<p>Varbase has successfully delivered over 200 digital experience projects for global brands and international enterprises that need the best Drupal web development and design capabilities for their custom and complex technical requirements.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-subtle-text
@@ -387,6 +387,9 @@ default:
         outline: true
         size: btn-md
         label: 'See All Varbase’s Features'
+        href:
+          uri: 'internal:/features'
+          options: {  }
         target: self
         disabled: false
         icon: none
@@ -467,6 +470,9 @@ default:
         outline: true
         size: btn-md
         label: 'Join Our Slack Channel'
+        href:
+          uri: 'https://www.vardot.com/join-varbase-slack-workspace'
+          options: {  }
         target: self
         disabled: false
         icon: arrow-up-right

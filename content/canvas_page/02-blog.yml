@@ -207,6 +207,9 @@ default:
         outline: true
         size: btn-md
         label: 'Learn More About Varbase'
+        href:
+          uri: 'internal:/about-varbase'
+          options: {  }
         target: self
         disabled: false
         icon: none
@@ -268,6 +271,9 @@ default:
         outline: true
         size: btn-md
         label: 'Contact Us Now'
+        href:
+          uri: 'internal:/contact-us'
+          options: {  }
         target: self
         disabled: false
         icon: none

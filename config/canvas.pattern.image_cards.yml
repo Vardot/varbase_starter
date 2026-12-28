@@ -281,6 +281,9 @@ component_tree:
       outline: true
       size: btn-md
       label: 'See All Varbase’s Features'
+      href:
+        uri: 'internal:/features'
+        options: {  }
       target: self
       disabled: false
       icon: none
