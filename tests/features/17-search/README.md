@@ -18,9 +18,9 @@ FEATURES="tests/features/17-search/**/*.feature" ddev yarn test:chromium
 | Feature file | Description | Scenarios |
 | --- | --- | --- |
 | `17-01-header-search.feature` | Search - Header search | 3 |
-| `17-02-search-page.feature` | Search - The search page | 14 |
+| `17-02-search-page.feature` | Search - The search page | 15 |
 
-**Total: 17 scenarios across 2 feature files** (1 of them `@wip`, see below).
+**Total: 18 scenarios across 2 feature files** (1 of them `@wip`, see below).
 
 ## Notes
 

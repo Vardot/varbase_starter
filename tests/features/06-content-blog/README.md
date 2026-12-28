@@ -13,6 +13,6 @@ FEATURES="tests/features/06-content-blog/**/*.feature" ddev yarn test:chromium
 | Feature file | Description | Scenarios |
 | --- | --- | --- |
 | `06-01-blog-permissions.feature` | Content Structure - Blog post permissions | 6 |
-| `06-02-blog-page.feature` | Frontend Pages - Blog Listing Page | 4 |
+| `06-02-blog-page.feature` | Frontend Pages - Blog Listing Page | 5 |
 
-**Total: 10 scenarios across 2 feature files.**
+**Total: 11 scenarios across 2 feature files.**

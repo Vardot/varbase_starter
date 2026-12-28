@@ -5,7 +5,7 @@ dependencies:
     - options
   theme:
     - vartheme_bs5
-active_version: ead44d287f956a39
+active_version: d843b3d3e2e1704e
 versioned_properties:
   active:
     settings:
@@ -17,26 +17,43 @@ versioned_properties:
             allowed_values_function: canvas_load_allowed_values_for_component_prop
           field_instance_settings: {  }
           field_widget: options_select
-          default_value: null
+          default_value:
+            -
+              value: tabs
           expression: ℹ︎list_string␟value
           derived_schema_metadata: {  }
-    fallback_metadata:
-      slot_definitions: {  }
-  a672799ea76aabd6:
-    settings:
-      prop_field_definitions:
-        shape:
+        active_bg:
           required: false
           field_type: list_string
           field_storage_settings:
             allowed_values_function: canvas_load_allowed_values_for_component_prop
-          field_instance_settings: null
+          field_instance_settings: {  }
           field_widget: options_select
-          default_value: null
+          default_value:
+            -
+              value: default
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        border_color:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: default
           expression: ℹ︎list_string␟value
           derived_schema_metadata: {  }
     fallback_metadata:
-      slot_definitions: {  }
+      slot_definitions:
+        items:
+          title: 'Tab items'
+          description: 'One Tab Item for each tab.'
+        panes:
+          title: 'Tab panes'
+          description: 'One Tab Pane for each Tab Item, in the same order. Leave empty to use the tabs as plain links.'
 label: Tabs
 id: sdc.vartheme_bs5.tabs
 provider: vartheme_bs5

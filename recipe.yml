@@ -436,6 +436,33 @@ config:
     views.view.search:
       setProperties:
         display.default.display_options.filters.search_api_fulltext.expose.placeholder: 'Search by keyword'
+        # Results with the same relevance keep one order, so that none is on two pages.
+        display.default.display_options.sorts.created:
+          id: created
+          table: search_api_index_content
+          field: created
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+        display.default.display_options.sorts.search_api_id:
+          id: search_api_id
+          table: search_api_index_content
+          field: search_api_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
         display.default.display_options.header.result.content: 'Displaying @start - @end of @total results'
         display.default.display_options.empty.area_text_custom.content: '<p class="fs-5">No results match your search. Try other keywords or clear the filters.</p>'
         display.default.display_options.style:
@@ -737,6 +764,19 @@ config:
           parent_uuid: afd25b14-039e-464e-8c0c-4ca7eeeeae9c
           slot: content
           uuid: 64cc6d33-c24c-45be-a52b-1deb85fcab0b
+          component_id: block.views_exposed_filter_block.search-block_1
+          component_version: abd3c7419d413cec
+          inputs:
+            label: Search
+            label_display: '0'
+            views_label: ''
+    # The same for the "Site Header" pattern, the copy of this header.
+    canvas.pattern.header_global:
+      setProperties:
+        component_tree.de4ade0e-c510-4426-a429-baf1b4fdae4c:
+          parent_uuid: 4b8e91f4-73e2-4183-bd55-9de90808df45
+          slot: content
+          uuid: de4ade0e-c510-4426-a429-baf1b4fdae4c
           component_id: block.views_exposed_filter_block.search-block_1
           component_version: abd3c7419d413cec
           inputs:
