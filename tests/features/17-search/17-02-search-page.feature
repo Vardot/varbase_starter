@@ -26,6 +26,14 @@ Feature: Search - The search page
       And I should not see "The website encountered an unexpected error"
 
   @check @local @development @staging @production
+  Scenario: Check a Utility page result shows its description, not its whole text
+    Given I am an anonymous user
+     When I go to "/search?keywords=terms&f[0]=content_type:page"
+     Then ".view-display-id-results_block .views-row .card h3" should have text "Terms and Conditions"
+      And I should see "The terms that govern the use of this website and the services offered through it."
+      And I should not see "Intellectual property"
+
+  @check @local @development @staging @production
   Scenario: Check the filter rail lists Tags, then Content type, then Date Published
     Given I am an anonymous user
      When I go to "/search?keywords=the"
