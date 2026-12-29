@@ -14,6 +14,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Follow the components of Vartheme BS5
   ([#3639437](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639437)).
 
+### Fixed
+- Show the title and the description of a Utility page in the search results. Before, a result showed its whole
+  text
+  ([#3639438](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639438)).
+
 ## [1.0.18] - 2026-12-29
 ### Fixed
 - Give every link and button in the demo content an address that exists
