@@ -19,8 +19,9 @@ FEATURES="tests/features/09-drupal-canvas/**/*.feature" ddev yarn test:chromium
 | `09-05-canvas-hero-slider.feature` | Content Structure - Hero Slider in Drupal Canvas (Bootstrap 5 carousel: homepage slider, slides/overlay/button, editor add) | 7 |
 | `09-06-canvas-default-patterns.feature` | Drupal Canvas - default Canvas patterns (library listing, insert, publish, render) | 8 |
 | `09-07-canvas-page-translations.feature` | Drupal Canvas - translating a Canvas page (translation setup, translations overview, language + direction) | 3 |
+| `09-08-canvas-components.feature` | Drupal Canvas - components of the theme (the tabs and the call to action in the library, the button options of the call to action) | 2 |
 
-**Total: 32 scenarios across 7 feature files.**
+**Total: 34 scenarios across 8 feature files.**
 
 Two of the `09-07` scenarios are tagged `@wip`: they need a site with a second
 language and a translated Canvas page, which a fresh single-language install does
