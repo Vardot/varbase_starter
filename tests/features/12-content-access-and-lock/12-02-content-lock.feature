@@ -18,6 +18,8 @@ Feature: Content Management - Content Lock
       And wait
       And I wait for the text "Test Content Lock Blog Post" to appear
      Then I should see "Test Content Lock Blog Post"
+    # The message stands in the content, below the header.
+      And "main .alert-success" should have a count of 1
 
   @check @local @development @staging @production
   Scenario: Check that the webmaster can access and verify Content Lock settings
