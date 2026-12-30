@@ -6,21 +6,32 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.0.19] - 2026-12-30
 ### Added
+- Support languages that are written from right to left, such as Arabic and Hebrew, in every component
+  ([#3650142](https://www.drupal.org/i/3650142)).
 - List the search results in the language of the page
   ([#3639437](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639437)).
 
-### Changed
-- Follow the components of Vartheme BS5
-  ([#3639437](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639437)).
-
 ### Fixed
-- Give the close button of an alert the color of its text, as designed. The brand kit CSS set the color of the
-  message type
+- Show the errors of a form at its fields only, and every message below the header. Before, a large list of
+  all errors stood above the header
+  ([#3650422](https://www.drupal.org/i/3650422)).
+- Give the close button of an alert the color of its text, as designed
   ([#3639440](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639440)).
-- Show the title and the description of a Utility page in the search results. Before, a result showed its whole
-  text
+- Follow the components of Vartheme BS5, so a new site has one version of each component
+  ([#3639437](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639437)).
+- Show the title and the description of a Utility page in the search results. Before, a result showed its
+  whole text
   ([#3639438](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639438)).
+- Show the icons on the password page ([#3650141](https://www.drupal.org/i/3650141)).
+- Card Hero: print the content of the slots "Actions" and "Card media". Before, a component that was dropped
+  into them did not show
+  ([#3650296](https://www.drupal.org/i/3650296)).
+
+### Changed
+- Require Vartheme BS5 5.0.22.
 
 ## [1.0.18] - 2026-12-29
 ### Fixed
@@ -383,7 +394,8 @@ Use 1.0.0-rc2 instead.
 ### Added
 - Initial release of the Varbase Starter recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.18...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.19...1.0.x
+[1.0.19]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.18...1.0.19
 [1.0.18]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.17...1.0.18
 [1.0.17]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.16...1.0.17
 [1.0.16]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.15...1.0.16
