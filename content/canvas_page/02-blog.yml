@@ -37,7 +37,7 @@ default:
           CANVAS_ENTITY_REFERENCE:
             target_uuid: 96101fa7-b093-4238-9259-38f22da6fa9c
             target_type: media
-        overlay_bg: bg-dark
+        overlay_bg: gradient
         overlay_opacity: opacity-50
         padding_inline_start: ps-5
         padding_inline_end: pe-5
