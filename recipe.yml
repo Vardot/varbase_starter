@@ -252,14 +252,6 @@ config:
           .progress.progress, .progress-stacked.progress-stacked { --bs-progress-bar-bg: var(--bs-primary, #0d6efd); }
           .btn-close.btn-close { --bs-btn-close-focus-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--bs-primary, #0d6efd) calc(0.25 * 100%), transparent); }
           .vmh-container.vmh-container { background-color: var(--bs-primary, #0d6efd); }
-          .alert-primary.alert-dismissible .btn-close.btn-close { background: var(--bs-primary, #0d6efd); }
-          .alert-secondary.alert-dismissible .btn-close.btn-close { background: var(--bs-secondary, #ebe8e5); }
-          .alert-success.alert-dismissible .btn-close.btn-close { background: var(--bs-success, #198754); }
-          .alert-info.alert-dismissible .btn-close.btn-close { background: var(--bs-info, #0dcaf0); }
-          .alert-warning.alert-dismissible .btn-close.btn-close { background: color-mix(in srgb, var(--bs-warning, #ffc107) 80%, #fff); }
-          .alert-danger.alert-dismissible .btn-close.btn-close { background: color-mix(in srgb, var(--bs-danger, #dc3545) 80%, #000); }
-          .alert-light.alert-dismissible .btn-close.btn-close { background: color-mix(in srgb, var(--bs-light, #f8f9fa) 80%, #000); }
-          .alert-dark.alert-dismissible .btn-close.btn-close { background: color-mix(in srgb, var(--bs-dark, #001d38) 80%, #fff); }
 
           /* Text on a colour: white or black by WCAG luminance, as Bootstrap's color-contrast() picks it. Needs relative colours. */
           @supports (color: rgb(from red r g b)) and (width: calc(pow(2, 2) * 1px)) {
