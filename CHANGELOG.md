@@ -15,6 +15,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   ([#3639437](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639437)).
 
 ### Fixed
+- Give the close button of an alert the color of its text, as designed. The brand kit CSS set the color of the
+  message type
+  ([#3639440](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639440)).
 - Show the title and the description of a Utility page in the search results. Before, a result showed its whole
   text
   ([#3639438](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639438)).
