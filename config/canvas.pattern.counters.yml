@@ -20,7 +20,6 @@ component_tree:
     inputs:
       bg_edge2edge: false
       container_type: container
-      text_color: text-dark
       columns: 33-33-33
       padding_block_start: pt-5
       padding_block_end: pb-5
@@ -36,7 +35,7 @@ component_tree:
     component_id: sdc.vartheme_bs5.group
     component_version: aef7f7b22127c944
     inputs:
-      gap: gap-1
+      gap: gap-0
       align_items: align-items-center
       aos_once: false
     label: Group
@@ -45,12 +44,11 @@ component_tree:
     slot: content
     uuid: ac5eb124-b731-47cf-8595-8c2cdf78f978
     component_id: sdc.vartheme_bs5.heading
-    component_version: 0889e2ce906c3164
+    component_version: 8e12122e59730e0c
     inputs:
       heading_text: 469+
       level: 3
-      text_size: display-1
-      text_color: text-dark
+      text_size: display-numbers
     label: Heading
   856d0fa4-652e-4823-ae24-b9440663cb64:
     parent_uuid: 104c62e6-e984-4695-b62f-30209c443092
@@ -62,8 +60,7 @@ component_tree:
       text:
         value: '<p>Sites using Varbase</p>'
         format: canvas_html_block
-      text_size: fs-6
-      text_color: text-dark
+      text_size: fs-5
     label: Text
   a78ad87e-2248-4543-a2cf-34dd327b6e3c:
     parent_uuid: 3c12918d-a55c-4a09-aba9-15324a6681e1
@@ -72,7 +69,7 @@ component_tree:
     component_id: sdc.vartheme_bs5.group
     component_version: aef7f7b22127c944
     inputs:
-      gap: gap-1
+      gap: gap-0
       align_items: align-items-center
       aos_once: false
     label: Group
@@ -81,11 +78,11 @@ component_tree:
     slot: content
     uuid: 278695e6-effa-453e-b98f-51f06711512a
     component_id: sdc.vartheme_bs5.heading
-    component_version: 0889e2ce906c3164
+    component_version: 8e12122e59730e0c
     inputs:
       heading_text: 200+
       level: 3
-      text_size: display-1
+      text_size: display-numbers
     label: Heading
   28dde5fb-9860-4458-b4a2-197350d38fd4:
     parent_uuid: a78ad87e-2248-4543-a2cf-34dd327b6e3c
@@ -97,7 +94,7 @@ component_tree:
       text:
         value: '<p>Projects delivered by Vardot</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
     label: Text
   898be8e4-fd28-4d57-b32e-fd8c3c686a21:
     parent_uuid: 3c12918d-a55c-4a09-aba9-15324a6681e1
@@ -106,7 +103,7 @@ component_tree:
     component_id: sdc.vartheme_bs5.group
     component_version: aef7f7b22127c944
     inputs:
-      gap: gap-1
+      gap: gap-0
       align_items: align-items-center
       aos_once: false
     label: Group
@@ -115,11 +112,11 @@ component_tree:
     slot: content
     uuid: 8b4997e0-dac5-4dc3-87b5-fc2e573f39d4
     component_id: sdc.vartheme_bs5.heading
-    component_version: 0889e2ce906c3164
+    component_version: 8e12122e59730e0c
     inputs:
       heading_text: 10+
       level: 3
-      text_size: display-1
+      text_size: display-numbers
     label: Heading
   f8a5bf84-1e73-4f3a-b0a1-7544e94f3774:
     parent_uuid: 898be8e4-fd28-4d57-b32e-fd8c3c686a21
@@ -131,5 +128,5 @@ component_tree:
       text:
         value: '<p>Years building Drupal</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
     label: Text

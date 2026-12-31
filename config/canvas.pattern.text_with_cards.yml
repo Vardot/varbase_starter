@@ -36,7 +36,7 @@ component_tree:
       bg_edge2edge: true
       container_type: container
       columns: 33-33-33
-      gutter: 'gx-5 gy-5'
+      gutter: 'gx-4 gy-4'
       padding_block_start: pt-5
       padding_block_end: pb-5
       margin_block_start: mt-5
@@ -55,15 +55,6 @@ component_tree:
       heading_text: 'Everything you need to build'
       level: 2
     label: Heading
-  42e2f7f2-cd8a-494b-b49c-96d78e31590b:
-    parent_uuid: 63f0b4b0-6dc1-4e8a-9066-811bdaea07bd
-    slot: col_1
-    uuid: 42e2f7f2-cd8a-494b-b49c-96d78e31590b
-    component_id: sdc.vartheme_bs5.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-2
-    label: Spacer
   67ed0375-7a50-41b5-a538-14d3e0d3b657:
     parent_uuid: 63f0b4b0-6dc1-4e8a-9066-811bdaea07bd
     slot: col_1
@@ -74,6 +65,15 @@ component_tree:
       heading_text: 'Built to empower organizations'
       level: 2
     label: Heading
+  42e2f7f2-cd8a-494b-b49c-96d78e31590b:
+    parent_uuid: 63f0b4b0-6dc1-4e8a-9066-811bdaea07bd
+    slot: col_1
+    uuid: 42e2f7f2-cd8a-494b-b49c-96d78e31590b
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-1
+    label: Spacer
   e64b4e3a-de12-42bb-bf2d-d59305ca6c17:
     parent_uuid: 63f0b4b0-6dc1-4e8a-9066-811bdaea07bd
     slot: col_1
@@ -86,6 +86,14 @@ component_tree:
         format: canvas_html_block
       text_color: text-subtle-text
     label: Text
+  cd2d9b1e-695f-5914-a7c0-d6f5d6c51182:
+    parent_uuid: 63f0b4b0-6dc1-4e8a-9066-811bdaea07bd
+    slot: col_1
+    uuid: cd2d9b1e-695f-5914-a7c0-d6f5d6c51182
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
   8bf7a563-fd52-416c-b0e5-27afd9ce7b28:
     parent_uuid: 63f0b4b0-6dc1-4e8a-9066-811bdaea07bd
     slot: col_1
@@ -117,7 +125,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
       icon_image:
@@ -132,6 +140,15 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  ea069e59-6d89-44ed-a0ce-f09725d0f469:
+    parent_uuid: 3b9cc2ec-a59f-4b39-a72c-4c6a6651d952
+    slot: content
+    uuid: ea069e59-6d89-44ed-a0ce-f09725d0f469
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
+    label: Spacer
   c34c5f68-f376-482f-9b26-9dbe7c7084fc:
     parent_uuid: 3b9cc2ec-a59f-4b39-a72c-4c6a6651d952
     slot: content
@@ -142,15 +159,6 @@ component_tree:
       heading_text: 'AI Integration'
       level: 3
     label: Heading
-  ea069e59-6d89-44ed-a0ce-f09725d0f469:
-    parent_uuid: 3b9cc2ec-a59f-4b39-a72c-4c6a6651d952
-    slot: content
-    uuid: ea069e59-6d89-44ed-a0ce-f09725d0f469
-    component_id: sdc.vartheme_bs5.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-1
-    label: Spacer
   1b77dae0-dd4d-4ff7-b46d-9ffeda889428:
     parent_uuid: 3b9cc2ec-a59f-4b39-a72c-4c6a6651d952
     slot: content
@@ -161,7 +169,7 @@ component_tree:
       text:
         value: '<p>Optional AI recipes add content and workflow automation, like alt text and tagging.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text
   261234b6-9e4e-437a-a4c1-a3f3e8c6321e:
@@ -174,7 +182,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
       icon_image:
@@ -189,6 +197,15 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  37ad87b7-9467-4cda-a394-1377a61c479e:
+    parent_uuid: 261234b6-9e4e-437a-a4c1-a3f3e8c6321e
+    slot: content
+    uuid: 37ad87b7-9467-4cda-a394-1377a61c479e
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
+    label: Spacer
   c636b7cd-d964-45a8-ac12-9106dd25021c:
     parent_uuid: 261234b6-9e4e-437a-a4c1-a3f3e8c6321e
     slot: content
@@ -199,15 +216,6 @@ component_tree:
       heading_text: 'Responsive Design'
       level: 3
     label: Heading
-  37ad87b7-9467-4cda-a394-1377a61c479e:
-    parent_uuid: 261234b6-9e4e-437a-a4c1-a3f3e8c6321e
-    slot: content
-    uuid: 37ad87b7-9467-4cda-a394-1377a61c479e
-    component_id: sdc.vartheme_bs5.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-1
-    label: Spacer
   f17ad3a9-4d31-4a15-aff3-cbb58c71f18c:
     parent_uuid: 261234b6-9e4e-437a-a4c1-a3f3e8c6321e
     slot: content
@@ -218,6 +226,6 @@ component_tree:
       text:
         value: '<p>A mobile-first, responsive theme that adapts to every screen size.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text

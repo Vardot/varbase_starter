@@ -41,6 +41,14 @@ component_tree:
       heading_text: 'Ask us about anything'
       level: 2
     label: Heading
+  67c827dc-a935-52fe-b0d9-736534d2bff5:
+    parent_uuid: 179b3860-636c-4074-a550-fd021ff11904
+    slot: col_1
+    uuid: 67c827dc-a935-52fe-b0d9-736534d2bff5
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
   e7706d44-4876-4238-9ba5-f16ffb96a42c:
     parent_uuid: 179b3860-636c-4074-a550-fd021ff11904
     slot: col_1
@@ -63,13 +71,15 @@ component_tree:
     component_version: aef7f7b22127c944
     inputs:
       background_color: bg-secondary-subtle
-      direction: horizontal
-      padding_block_start: pt-5
-      padding_block_end: pb-5
-      padding_inline_start: ps-5
-      padding_inline_end: pe-5
+      direction: vertical
+      padding_block_start: pt-4
+      padding_block_end: pb-4
+      padding_inline_start: ps-4
+      padding_inline_end: pe-4
       radius: rounded-2
       aos_once: true
+      gap: gap-0
+      margin_inline_start: ms-5
     label: Group
   06914e88-8bb5-4caa-9676-234439736ca6:
     parent_uuid: 480e9841-537f-4933-802a-0f812955e215
@@ -91,8 +101,8 @@ component_tree:
       text:
         value: '<p><strong>US &amp; Canada</strong><br>Phone Number: (408) 329 9888<br>Address: 3080 Olcott St, Suite A115, Santa Clara, CA 95054</p>'
         format: canvas_html_block
-      text_size: none
-      text_color: text-body
+      text_size: fs-5
+      text_color: text-subtle-text
     label: Text
   4f2f1f61-c420-4729-a13d-570c7b0da587:
     parent_uuid: 480e9841-537f-4933-802a-0f812955e215
@@ -122,5 +132,5 @@ component_tree:
       icon_first: false
       alignment: inline
       full_width: false
-      radius: rounded
+      radius: rounded-1
     label: Button

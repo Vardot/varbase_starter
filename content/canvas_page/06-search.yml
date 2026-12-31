@@ -29,6 +29,7 @@ default:
         padding_block_end: pb-5
         section_header: true
         section_footer: false
+        bg_edge2edge: true
     -
       parent_uuid: a8246aea-4985-5558-80d0-bce49ada9879
       slot: header_slot
@@ -100,8 +101,6 @@ default:
       uuid: f0686b86-c9d1-52b8-af51-bb20919eb52d
       component_id: sdc.vartheme_bs5.divider
       inputs:
-        border_color: border-dark
-        opacity: opacity-25
         margin_top: mt-3
         margin_bottom: mb-3
     -
@@ -128,8 +127,6 @@ default:
       uuid: 951e05b4-7335-5ac6-9950-022b38eca988
       component_id: sdc.vartheme_bs5.divider
       inputs:
-        border_color: border-dark
-        opacity: opacity-25
         margin_top: mt-3
         margin_bottom: mb-3
     -
