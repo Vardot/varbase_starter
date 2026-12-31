@@ -7,10 +7,10 @@ cssVariable: '--bs-border-color'
 value:
   colorSpace: srgb
   components:
-    - 0.9529
-    - 0.9451
-    - 0.9373
+    - 0.9216
+    - 0.9098
+    - 0.898
   alpha: null
-  hex: '#f3f1ef'
+  hex: '#ebe8e5'
 displayFormat: hex
 weight: 18
