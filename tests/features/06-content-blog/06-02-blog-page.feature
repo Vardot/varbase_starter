@@ -36,6 +36,29 @@ Feature: Frontend Pages - Blog Listing Page
      Then I should see "About Varbase"
       And I should see "Contact Us"
 
+  @check @local @development
+  Scenario: Check that visitors can filter the blog posts by type
+    Given I am an anonymous user
+     When I go to "/blog"
+      And wait
+     Then I should see "Showing 1-12"
+      And I should see "The Community Behind Varbase"
+     When I select "Tutorials" from "Type"
+      And I press "Apply Filter"
+      And I wait until the page is loaded
+     Then I should see "Getting Started with Varbase"
+      And I should not see "The Community Behind Varbase"
+
+  @check @local @development
+  Scenario: Check that a blog post shows its type, related articles and a button to the contact page
+    Given I am an anonymous user
+     When I go to "/blog/getting-started-varbase-step-step-guide-first-time-users"
+      And wait
+     Then I should see "Tutorials" in the "main .taxonomy" element
+      And I should see "Related Articles"
+      And I should see 3 "[class*='blog-related'] .card" elements
+      And the element "main a.btn-primary[href$='/contact-us']" should be displayed
+
   # The pages of the tags are in no menu. The tag "Varbase" has more than ten
   # posts, so its page has the short pager, which no other listing uses.
   @check @local @development
