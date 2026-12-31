@@ -36,7 +36,7 @@ default:
       value: false
   weight:
     -
-      value: 40
+      value: -50
   expanded:
     -
       value: false

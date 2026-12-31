@@ -51,7 +51,7 @@ component_tree:
     component_version: aef7f7b22127c944
     inputs:
       direction: horizontal
-      gap: gap-3
+      gap: gap-4
       wrap: wrap
       align_items: align-items-center
       justify_content: justify-content-end
@@ -79,4 +79,4 @@ component_tree:
       open_label: 'Close search'
       placement: end
       panel: bar
-      expand_in_editor: true
+      expand_in_editor: false
