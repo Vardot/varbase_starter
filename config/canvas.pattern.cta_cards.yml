@@ -51,7 +51,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
     label: 'Text Card'
@@ -75,7 +75,7 @@ component_tree:
       text:
         value: '<p>Varbase has successfully delivered over 200 digital experience projects for global brands and international enterprises that need the best Drupal web development and design capabilities for their custom and complex technical requirements.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text
   6059c74a-d85c-4b0f-b537-91f3998a3988:
@@ -87,6 +87,14 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  8d69855c-5fd6-53b1-98aa-d7a9714684fb:
+    parent_uuid: db674ad5-a689-4ba3-998e-7910698261c0
+    slot: content
+    uuid: 8d69855c-5fd6-53b1-98aa-d7a9714684fb
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
   7f65fa7d-17f4-4064-bcde-abdf26e8e75c:
     parent_uuid: db674ad5-a689-4ba3-998e-7910698261c0
     slot: content
@@ -94,8 +102,8 @@ component_tree:
     component_id: sdc.vartheme_bs5.button
     component_version: de3d2ab04711f861
     inputs:
-      variant: btn-primary
-      outline: true
+      variant: btn-link
+      outline: false
       size: btn-md
       label: 'Learn more'
       href:
@@ -106,7 +114,7 @@ component_tree:
       icon_first: false
       alignment: left
       full_width: false
-      radius: rounded
+      radius: rounded-1
     label: Button
   ca76a503-e3fd-4fc8-bf54-8eb7f7b592d4:
     parent_uuid: aa4cd243-a564-405d-83fb-27454c5db46f
@@ -118,7 +126,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
     label: 'Text Card'
@@ -142,7 +150,7 @@ component_tree:
       text:
         value: '<p>Read the latest articles, tutorials, and release notes on the Varbase blog.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text
   e2f96d54-fe49-443d-ac5a-e9fa19569cb3:
@@ -154,6 +162,14 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  66c3493a-5a17-57b0-a380-b6ea2b81ed1b:
+    parent_uuid: ca76a503-e3fd-4fc8-bf54-8eb7f7b592d4
+    slot: content
+    uuid: 66c3493a-5a17-57b0-a380-b6ea2b81ed1b
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
   5ce80e8c-39e3-4946-9aae-e60156b93ab7:
     parent_uuid: ca76a503-e3fd-4fc8-bf54-8eb7f7b592d4
     slot: content
@@ -161,8 +177,8 @@ component_tree:
     component_id: sdc.vartheme_bs5.button
     component_version: de3d2ab04711f861
     inputs:
-      variant: btn-primary
-      outline: true
+      variant: btn-link
+      outline: false
       size: btn-md
       label: 'View Updates'
       href:
@@ -173,5 +189,5 @@ component_tree:
       icon_first: false
       alignment: left
       full_width: false
-      radius: rounded
+      radius: rounded-1
     label: Button

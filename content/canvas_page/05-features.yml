@@ -38,7 +38,7 @@ default:
         container_type: container
         bg_edge2edge: false
         height: ribbon
-        flex_position: center-left
+        flex_position: bottom-left
         object_position: center
         radius: rounded-2
         media:
@@ -47,8 +47,6 @@ default:
             target_type: media
         overlay_bg: gradient
         overlay_opacity: opacity-50
-        padding_inline_start: ps-5
-        padding_inline_end: pe-5
     -
       parent_uuid: f7af211e-ef13-405b-8f78-5a018e5d7556
       slot: media_banner_slot
@@ -63,7 +61,7 @@ default:
       uuid: 1a361974-55a2-42d8-bcd8-dfa0b3baa194
       component_id: sdc.vartheme_bs5.spacer
       inputs:
-        size: py-4
+        size: py-2
     -
       parent_uuid: f7af211e-ef13-405b-8f78-5a018e5d7556
       slot: media_banner_slot
@@ -76,21 +74,21 @@ default:
     -
       parent_uuid: f7af211e-ef13-405b-8f78-5a018e5d7556
       slot: media_banner_slot
+      uuid: 08283380-e3a1-4951-bd4f-5b54e480d9a1
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-1
+    -
+      parent_uuid: f7af211e-ef13-405b-8f78-5a018e5d7556
+      slot: media_banner_slot
       uuid: 60373deb-3428-4b93-8338-fd6674f39940
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
           value: "<p>Varbase is an enterprise Drupal distribution built on Drupal 11. Recipe-based, secure, and scalable.</p>"
           format: canvas_html_block
-        text_size: none
+        text_size: fs-5
         text_color: text-white
-    -
-      parent_uuid: f7af211e-ef13-405b-8f78-5a018e5d7556
-      slot: media_banner_slot
-      uuid: 08283380-e3a1-4951-bd4f-5b54e480d9a1
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-4
     -
       uuid: e718550d-6536-4145-9e0b-ff1e2eeda79b
       component_id: sdc.vartheme_bs5.section
@@ -123,8 +121,8 @@ default:
         padded: false
         equal_height: true
         stretched_link: false
-        gutters_between: 'g-4 g-lg-5'
-        corner_style: rounded-3
+        gutters_between: g-4
+        corner_style: rounded-2
         content_vertical_alignment: align-items-center
         columns_xs_size: '07_05'
     -
@@ -141,7 +139,7 @@ default:
       uuid: db5476f0-1ec3-4248-a3be-cbda970ba4e6
       component_id: sdc.vartheme_bs5.spacer
       inputs:
-        size: py-2
+        size: py-1
     -
       parent_uuid: dd547174-414a-4d87-bb60-2d550d63373d
       slot: content
@@ -152,7 +150,7 @@ default:
           value: '<p>Varbase comes with top security standards for an enterprise-security level website. You will find Password Policy, Security Review, Security Kit, and Username Enumeration Prevention are installed and configured to secure your site. Honeypot is also being used to lock your forms from spam bots.</p>'
           format: canvas_html_block
         text_size: none
-        text_color: text-subtle-text
+        text_color: text-body
     -
       uuid: 0d26b7d5-55e1-4a2e-97a0-b64b8b131b82
       component_id: sdc.vartheme_bs5.section
@@ -166,7 +164,7 @@ default:
         container_type: container
         aos_once: false
         columns: 33-33-33
-        gutter: 'gx-5 gy-5'
+        gutter: 'gx-4 gy-4'
         margin_block_start: mt-5
         margin_block_end: mb-5
     -
@@ -188,7 +186,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
         icon_image:
           CANVAS_ENTITY_REFERENCE:
             target_uuid: 1955c46d-6f86-50a7-880a-fa8d434c5abb
@@ -203,18 +201,18 @@ default:
     -
       parent_uuid: c950c93a-d040-424a-9874-4d69f12b7f7c
       slot: content
+      uuid: 3dcbb939-233b-4b6f-939f-82afa8639adf
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: c950c93a-d040-424a-9874-4d69f12b7f7c
+      slot: content
       uuid: a608c31d-7a04-4024-bec4-60306cc41c48
       component_id: sdc.vartheme_bs5.heading
       inputs:
         level: 3
         heading_text: Multilingual
-    -
-      parent_uuid: c950c93a-d040-424a-9874-4d69f12b7f7c
-      slot: content
-      uuid: 3dcbb939-233b-4b6f-939f-82afa8639adf
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-1
     -
       parent_uuid: c950c93a-d040-424a-9874-4d69f12b7f7c
       slot: content
@@ -224,7 +222,7 @@ default:
         text:
           value: '<p>Build and translate content in multiple languages, with localization ready out of the box.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       parent_uuid: 0d26b7d5-55e1-4a2e-97a0-b64b8b131b82
@@ -237,7 +235,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
         icon_image:
           CANVAS_ENTITY_REFERENCE:
             target_uuid: 1fbeced8-3376-5027-a8df-67d07c1352e3
@@ -252,18 +250,18 @@ default:
     -
       parent_uuid: 48c259b4-8a7a-42fa-a988-e9eacc50da27
       slot: content
+      uuid: 3a0c8483-07af-4948-b30b-d54c4fba340d
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: 48c259b4-8a7a-42fa-a988-e9eacc50da27
+      slot: content
       uuid: 2a8b6908-b305-4eaa-a7d9-0096df54c437
       component_id: sdc.vartheme_bs5.heading
       inputs:
         level: 3
         heading_text: 'Enterprise Security'
-    -
-      parent_uuid: 48c259b4-8a7a-42fa-a988-e9eacc50da27
-      slot: content
-      uuid: 3a0c8483-07af-4948-b30b-d54c4fba340d
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-1
     -
       parent_uuid: 48c259b4-8a7a-42fa-a988-e9eacc50da27
       slot: content
@@ -273,7 +271,7 @@ default:
         text:
           value: '<p>Hardened with security best practices, spam protection, and access controls.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       parent_uuid: 0d26b7d5-55e1-4a2e-97a0-b64b8b131b82
@@ -286,7 +284,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
         icon_image:
           CANVAS_ENTITY_REFERENCE:
             target_uuid: 70e666ba-6af5-5456-bf74-13c53e653fb5
@@ -301,18 +299,18 @@ default:
     -
       parent_uuid: 614cb7e0-4cdd-49fe-aa37-34a9c7ff1dd2
       slot: content
+      uuid: 67eb36f1-e15c-42d1-b668-26c8865419c1
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: 614cb7e0-4cdd-49fe-aa37-34a9c7ff1dd2
+      slot: content
       uuid: 98e30cd8-afc8-4254-8ef0-7e5e94aff94f
       component_id: sdc.vartheme_bs5.heading
       inputs:
         level: 3
         heading_text: Accessibility
-    -
-      parent_uuid: 614cb7e0-4cdd-49fe-aa37-34a9c7ff1dd2
-      slot: content
-      uuid: 67eb36f1-e15c-42d1-b668-26c8865419c1
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-1
     -
       parent_uuid: 614cb7e0-4cdd-49fe-aa37-34a9c7ff1dd2
       slot: content
@@ -322,7 +320,7 @@ default:
         text:
           value: '<p>Built to current web standards so your site stays usable for everyone.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       uuid: 47ffad9d-3918-4b01-b396-3e30b3965388
@@ -333,7 +331,7 @@ default:
         padded: true
         equal_height: true
         stretched_link: false
-        corner_style: rounded-3
+        corner_style: rounded-2
     -
       parent_uuid: 47ffad9d-3918-4b01-b396-3e30b3965388
       slot: content
@@ -356,7 +354,7 @@ default:
       uuid: f4f2a726-8228-4b2f-b514-59de953d6c8f
       component_id: sdc.vartheme_bs5.spacer
       inputs:
-        size: py-2
+        size: py-1
     -
       parent_uuid: 47ffad9d-3918-4b01-b396-3e30b3965388
       slot: content
@@ -366,7 +364,7 @@ default:
         text:
           value: '<p class="text-align-center">Websites you build with Varbase load fast, rank well, and stay fully responsive.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: none
         text_color: text-white
     -
       parent_uuid: 47ffad9d-3918-4b01-b396-3e30b3965388
@@ -413,7 +411,7 @@ default:
         container_type: container
         aos_once: false
         columns: 50-50
-        gutter: 'gx-5 gy-5'
+        gutter: 'gx-4 gy-4'
         margin_block_start: mt-5
     -
       parent_uuid: 931a7fa2-b4d0-42f5-9d9a-990b7b2aaab4
@@ -434,7 +432,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
     -
       parent_uuid: 27f58c35-f9a4-4154-9056-710ec5a5759b
       slot: content
@@ -446,20 +444,13 @@ default:
     -
       parent_uuid: 27f58c35-f9a4-4154-9056-710ec5a5759b
       slot: content
-      uuid: 9582620a-90e2-4544-a52d-9eefeff77180
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-1
-    -
-      parent_uuid: 27f58c35-f9a4-4154-9056-710ec5a5759b
-      slot: content
       uuid: 9a4e96dd-92aa-4c27-ab3a-75a0e2d700cd
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
           value: '<p>Varbase is released every 2 to 3 weeks. Minor releases will be tagged when new features are introduced.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       parent_uuid: 27f58c35-f9a4-4154-9056-710ec5a5759b
@@ -471,11 +462,18 @@ default:
     -
       parent_uuid: 27f58c35-f9a4-4154-9056-710ec5a5759b
       slot: content
+      uuid: 9582620a-90e2-4544-a52d-9eefeff77180
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: 27f58c35-f9a4-4154-9056-710ec5a5759b
+      slot: content
       uuid: 1d638437-cebe-4d2e-8888-5c65917fd009
       component_id: sdc.vartheme_bs5.button
       inputs:
-        variant: btn-primary
-        outline: true
+        variant: btn-link
+        outline: false
         size: btn-md
         label: 'Learn More About Varbase'
         target: self
@@ -483,7 +481,7 @@ default:
         icon: none
         icon_first: false
         full_width: false
-        radius: rounded
+        radius: rounded-1
         href:
           uri: 'https://docs.varbase.vardot.com/11.0.x'
           options: {  }
@@ -498,7 +496,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
     -
       parent_uuid: d1d8448d-da93-4659-82d3-cc597354640a
       slot: content
@@ -510,20 +508,13 @@ default:
     -
       parent_uuid: d1d8448d-da93-4659-82d3-cc597354640a
       slot: content
-      uuid: 81ee3324-68d1-4b22-9cb6-eaa07753c633
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-1
-    -
-      parent_uuid: d1d8448d-da93-4659-82d3-cc597354640a
-      slot: content
       uuid: 7aa27810-4995-4828-b365-42e412b2d790
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
           value: '<p>Varbase follows the Drupal release cycle. A Varbase version such as 11.0.x runs on its matching Drupal major version, Drupal 11.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       parent_uuid: d1d8448d-da93-4659-82d3-cc597354640a
@@ -535,11 +526,18 @@ default:
     -
       parent_uuid: d1d8448d-da93-4659-82d3-cc597354640a
       slot: content
+      uuid: 81ee3324-68d1-4b22-9cb6-eaa07753c633
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: d1d8448d-da93-4659-82d3-cc597354640a
+      slot: content
       uuid: 171f1cc8-5622-45c2-b156-f54a10c0fc37
       component_id: sdc.vartheme_bs5.button
       inputs:
-        variant: btn-primary
-        outline: true
+        variant: btn-link
+        outline: false
         size: btn-md
         label: 'View Updates'
         target: self
@@ -547,7 +545,7 @@ default:
         icon: none
         icon_first: false
         full_width: false
-        radius: rounded
+        radius: rounded-1
         href:
           uri: 'https://docs.varbase.vardot.com/readme/whats-new-in-varbase-11'
           options: {  }

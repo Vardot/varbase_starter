@@ -30,7 +30,7 @@ default:
         container_type: container
         bg_edge2edge: false
         height: ribbon
-        flex_position: center-left
+        flex_position: bottom-left
         object_position: center
         radius: rounded-2
         media:
@@ -39,8 +39,6 @@ default:
             target_type: media
         overlay_bg: gradient
         overlay_opacity: opacity-50
-        padding_inline_start: ps-5
-        padding_inline_end: pe-5
     -
       parent_uuid: 4e770ae1-c57d-48cd-905f-f806ac1e7732
       slot: media_banner_slot
@@ -55,7 +53,7 @@ default:
       uuid: 01eb4dbb-752a-4548-995a-b84554a5672f
       component_id: sdc.vartheme_bs5.spacer
       inputs:
-        size: py-4
+        size: py-2
     -
       parent_uuid: 4e770ae1-c57d-48cd-905f-f806ac1e7732
       slot: media_banner_slot
@@ -68,21 +66,21 @@ default:
     -
       parent_uuid: 4e770ae1-c57d-48cd-905f-f806ac1e7732
       slot: media_banner_slot
+      uuid: 2d64e22b-a473-40fe-8447-c06bc203bea4
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-1
+    -
+      parent_uuid: 4e770ae1-c57d-48cd-905f-f806ac1e7732
+      slot: media_banner_slot
       uuid: 3ac70592-f018-4c1b-b3b8-35fbb061fd86
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
           value: '<p>Get in touch with the Varbase team. We are here to help.</p>'
           format: canvas_html_block
-        text_size: none
+        text_size: fs-5
         text_color: text-white
-    -
-      parent_uuid: 4e770ae1-c57d-48cd-905f-f806ac1e7732
-      slot: media_banner_slot
-      uuid: 2d64e22b-a473-40fe-8447-c06bc203bea4
-      component_id: sdc.vartheme_bs5.spacer
-      inputs:
-        size: py-4
     -
       uuid: 3fd9081e-64e2-4539-897b-8508995df18c
       component_id: sdc.vartheme_bs5.spacer
@@ -111,6 +109,13 @@ default:
     -
       parent_uuid: e35f7f76-b49e-4356-9bd3-46863e47d7ce
       slot: col_1
+      uuid: 59dba023-169f-542c-820f-c5616d0278ee
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: e35f7f76-b49e-4356-9bd3-46863e47d7ce
+      slot: col_1
       uuid: 7e68a959-e42b-4ea5-b630-87d340fe0d37
       component_id: block.webform_block
       inputs:
@@ -129,11 +134,13 @@ default:
         background_color: bg-secondary-subtle
         radius: rounded-2
         aos_once: true
-        padding_block_start: pt-5
-        padding_block_end: pb-5
-        padding_inline_start: ps-5
-        padding_inline_end: pe-5
-        direction: horizontal
+        padding_block_start: pt-4
+        padding_block_end: pb-4
+        padding_inline_start: ps-4
+        padding_inline_end: pe-4
+        direction: vertical
+        gap: gap-0
+        margin_inline_start: ms-5
     -
       parent_uuid: 073531b6-8ae0-4c15-99dc-60977c14325a
       slot: content
@@ -151,8 +158,8 @@ default:
         text:
           value: '<p><strong>US &amp; Canada</strong><br>Phone Number: (408) 329 9888<br>Address: 3080 Olcott St, Suite A115, Santa Clara, CA 95054</p>'
           format: canvas_html_block
-        text_size: none
-        text_color: text-body
+        text_size: fs-5
+        text_color: text-subtle-text
     -
       parent_uuid: 073531b6-8ae0-4c15-99dc-60977c14325a
       slot: content
@@ -174,7 +181,7 @@ default:
         icon_first: false
         alignment: inline
         full_width: false
-        radius: rounded
+        radius: rounded-1
         label: 'Try Varbase for Free'
         href:
           uri: 'https://docs.varbase.vardot.com/11.0.x'
@@ -211,7 +218,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
     -
       parent_uuid: 9a1108bc-e6d2-4f6d-85c6-64a916ba1abf
       slot: content
@@ -229,7 +236,7 @@ default:
         text:
           value: '<p>Varbase has successfully delivered over 200 digital experience projects for global brands and international enterprises that need the best Drupal web development and design capabilities for their custom and complex technical requirements.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       parent_uuid: 9a1108bc-e6d2-4f6d-85c6-64a916ba1abf
@@ -241,20 +248,27 @@ default:
     -
       parent_uuid: 9a1108bc-e6d2-4f6d-85c6-64a916ba1abf
       slot: content
+      uuid: a9f788a7-4cf1-5399-93c2-5a7a490be4b4
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: 9a1108bc-e6d2-4f6d-85c6-64a916ba1abf
+      slot: content
       uuid: 4ec7d907-5fd5-42d5-b0ff-0e7060219b34
       component_id: sdc.vartheme_bs5.button
       inputs:
-        variant: btn-primary
+        variant: btn-link
         size: btn-md
         label: 'Learn about Varbase'
         icon: none
         icon_first: false
         disabled: false
-        radius: rounded
+        radius: rounded-1
         href:
           uri: 'https://www.vardot.com/en/solutions/varbase'
           options: {  }
-        outline: true
+        outline: false
         full_width: false
         alignment: left
     -
@@ -268,7 +282,7 @@ default:
         equal_height: true
         stretched_link: false
         background_color: bg-secondary-subtle
-        corner_style: rounded-3
+        corner_style: rounded-2
     -
       parent_uuid: cc5eaedb-de33-46db-b9c5-c1a22b0fdaad
       slot: content
@@ -286,7 +300,7 @@ default:
         text:
           value: '<p>Read the latest articles, tutorials, and release notes on the Varbase blog.</p>'
           format: canvas_html_block
-        text_size: fs-6
+        text_size: fs-5
         text_color: text-subtle-text
     -
       parent_uuid: cc5eaedb-de33-46db-b9c5-c1a22b0fdaad
@@ -298,20 +312,27 @@ default:
     -
       parent_uuid: cc5eaedb-de33-46db-b9c5-c1a22b0fdaad
       slot: content
+      uuid: f3379c2c-11c7-5173-b8a1-bab864ce733c
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: cc5eaedb-de33-46db-b9c5-c1a22b0fdaad
+      slot: content
       uuid: 7373576c-9de3-4d45-a5c3-fdb612672cba
       component_id: sdc.vartheme_bs5.button
       inputs:
-        variant: btn-primary
+        variant: btn-link
         size: btn-md
         label: 'View Updates'
         icon: none
         icon_first: false
         disabled: false
-        radius: rounded
+        radius: rounded-1
         href:
           uri: 'internal:/blog'
           options: {  }
-        outline: true
+        outline: false
         full_width: false
         alignment: left
   path:

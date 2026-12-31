@@ -31,7 +31,7 @@ component_tree:
       fit: object-fit-cover
       card_border: false
       padded: false
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: true
       link_url:
@@ -76,5 +76,6 @@ component_tree:
         sourceType: entity-field
         expression: 'ℹ︎␜entity:node:blog␝created␞␟value'
         adapter: unix_to_date
+      size: fs-6
 exposed_slots: {  }
 page_variant: null

@@ -36,7 +36,7 @@ component_tree:
       bg_edge2edge: true
       container_type: container
       columns: 33-33-33
-      gutter: 'gx-5 gy-5'
+      gutter: 'gx-4 gy-4'
       padding_block_start: pt-0
       padding_block_end: pb-5
       vertical_alignment: align-items-stretch
@@ -64,7 +64,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
       icon_image:
@@ -79,6 +79,15 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  6bcb2e3a-20d5-46c6-b189-6c88281039e4:
+    parent_uuid: 2838a875-78d1-4cfa-927c-29cace1cc59f
+    slot: content
+    uuid: 6bcb2e3a-20d5-46c6-b189-6c88281039e4
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
+    label: Spacer
   01bb3f3d-dea3-468f-b561-29121db437c2:
     parent_uuid: 2838a875-78d1-4cfa-927c-29cace1cc59f
     slot: content
@@ -89,15 +98,6 @@ component_tree:
       heading_text: Multilingual
       level: 3
     label: Heading
-  6bcb2e3a-20d5-46c6-b189-6c88281039e4:
-    parent_uuid: 2838a875-78d1-4cfa-927c-29cace1cc59f
-    slot: content
-    uuid: 6bcb2e3a-20d5-46c6-b189-6c88281039e4
-    component_id: sdc.vartheme_bs5.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-1
-    label: Spacer
   faeef5bc-5368-42c3-9630-a6f581352bba:
     parent_uuid: 2838a875-78d1-4cfa-927c-29cace1cc59f
     slot: content
@@ -108,7 +108,7 @@ component_tree:
       text:
         value: '<p>Build and translate content in multiple languages, with localization ready out of the box.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text
   f37ffb3f-e9c3-4390-a48c-5d76362d58d5:
@@ -121,7 +121,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
       icon_image:
@@ -136,6 +136,15 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  26c6f4db-c179-4aa5-858d-e54c604e81b4:
+    parent_uuid: f37ffb3f-e9c3-4390-a48c-5d76362d58d5
+    slot: content
+    uuid: 26c6f4db-c179-4aa5-858d-e54c604e81b4
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
+    label: Spacer
   326928f2-8fb4-47bb-94fc-c1b61bc90a6b:
     parent_uuid: f37ffb3f-e9c3-4390-a48c-5d76362d58d5
     slot: content
@@ -146,15 +155,6 @@ component_tree:
       heading_text: 'Enterprise Security'
       level: 3
     label: Heading
-  26c6f4db-c179-4aa5-858d-e54c604e81b4:
-    parent_uuid: f37ffb3f-e9c3-4390-a48c-5d76362d58d5
-    slot: content
-    uuid: 26c6f4db-c179-4aa5-858d-e54c604e81b4
-    component_id: sdc.vartheme_bs5.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-1
-    label: Spacer
   69ef69fd-02ca-48ff-92d3-59fedd6008de:
     parent_uuid: f37ffb3f-e9c3-4390-a48c-5d76362d58d5
     slot: content
@@ -165,7 +165,7 @@ component_tree:
       text:
         value: '<p>Hardened with security best practices, spam protection, and access controls.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text
   24f0ea42-14af-4a6e-be9d-0e76f71eee91:
@@ -178,7 +178,7 @@ component_tree:
       card_border: false
       background_color: bg-secondary-subtle
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
       icon_image:
@@ -193,6 +193,15 @@ component_tree:
     inputs:
       size: py-4
     label: Spacer
+  4f10d25b-a1fc-4536-acb3-15edeb3eb0cd:
+    parent_uuid: 24f0ea42-14af-4a6e-be9d-0e76f71eee91
+    slot: content
+    uuid: 4f10d25b-a1fc-4536-acb3-15edeb3eb0cd
+    component_id: sdc.vartheme_bs5.spacer
+    component_version: 80de1b3919d08f87
+    inputs:
+      size: py-2
+    label: Spacer
   7235c44d-fd98-437c-9091-15d63680338f:
     parent_uuid: 24f0ea42-14af-4a6e-be9d-0e76f71eee91
     slot: content
@@ -203,15 +212,6 @@ component_tree:
       heading_text: Accessibility
       level: 3
     label: Heading
-  4f10d25b-a1fc-4536-acb3-15edeb3eb0cd:
-    parent_uuid: 24f0ea42-14af-4a6e-be9d-0e76f71eee91
-    slot: content
-    uuid: 4f10d25b-a1fc-4536-acb3-15edeb3eb0cd
-    component_id: sdc.vartheme_bs5.spacer
-    component_version: 80de1b3919d08f87
-    inputs:
-      size: py-1
-    label: Spacer
   db6c559b-2c4c-41d4-a54b-66e67243e69e:
     parent_uuid: 24f0ea42-14af-4a6e-be9d-0e76f71eee91
     slot: content
@@ -222,6 +222,6 @@ component_tree:
       text:
         value: '<p>Built to current web standards so your site stays usable for everyone.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: fs-5
       text_color: text-subtle-text
     label: Text

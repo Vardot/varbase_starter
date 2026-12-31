@@ -40,7 +40,7 @@ component_tree:
       card_border: false
       background_color: bg-dark
       padded: true
-      corner_style: rounded-3
+      corner_style: rounded-2
       equal_height: true
       stretched_link: false
     label: 'Text Card'
@@ -61,7 +61,6 @@ component_tree:
     inputs:
       heading_text: 'Kick-start Your Journey with us Today!'
       level: 2
-      text_size: h1
       text_color: text-white
       align: text-center
     label: Heading
@@ -72,7 +71,7 @@ component_tree:
     component_id: sdc.vartheme_bs5.spacer
     component_version: 80de1b3919d08f87
     inputs:
-      size: py-2
+      size: py-1
     label: Spacer
   10e3209e-eb69-4797-8ce8-30dc200becbe:
     parent_uuid: 0f9eae57-57e6-4e19-ad4f-9a1044d312ed
@@ -84,7 +83,7 @@ component_tree:
       text:
         value: '<p class="text-align-center">Websites you build with Varbase load fast, rank well, and stay fully responsive.</p>'
         format: canvas_html_block
-      text_size: fs-6
+      text_size: none
       text_color: text-white
     label: Text
   b30f9144-27ff-4e63-a996-6ae3fd4adb8b:
