@@ -23,9 +23,9 @@ component_tree:
     inputs:
       bg_edge2edge: true
       container_type: container
-      background_color: bg-light
+      background_color: bg-tertiary
       text_color: text-dark
-      columns: 50-50
+      columns: 67-33
       gutter: 'gx-3 gy-3'
       padding_block_start: pt-5
       padding_block_end: pb-0
@@ -83,7 +83,7 @@ component_tree:
     inputs:
       bg_edge2edge: true
       container_type: container
-      background_color: bg-light
+      background_color: bg-tertiary
       text_color: text-dark
       columns: 50-50
       gutter: 'gx-3 gy-3'
