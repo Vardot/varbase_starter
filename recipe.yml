@@ -76,6 +76,20 @@ config:
               exposed: {  }
           fallback_metadata:
             slot_definitions: null
+    canvas.component.block.views_block.blog-related:
+      simpleConfigUpdate:
+        versioned_properties.5d315815891e706f:
+          settings:
+            default_settings:
+              id: views_block:blog-related
+              label: 'Blog: Related blog posts'
+              label_display: '0'
+              provider: views
+              views_label: ''
+              items_per_page: null
+              exposed: {  }
+          fallback_metadata:
+            slot_definitions: null
     canvas.component.block.webform_block:
       simpleConfigUpdate:
         versioned_properties.b5dca6ca0519bf1b:
@@ -97,6 +111,322 @@ config:
     system.theme:
       simpleConfigUpdate:
         default: vartheme_bs5
+    # The page of a blog post: the category beside the date, the text in the
+    # middle, related articles and the call to action.
+    canvas.content_template.node.blog.full:
+      setComponentTreeIfComponentsExist:
+        component_tree:
+          3d365125-9aeb-5c7b-8386-9d75be87c1da:
+            uuid: 3d365125-9aeb-5c7b-8386-9d75be87c1da
+            component_id: sdc.vartheme_bs5.section
+            component_version: bd91585dac322c97
+            inputs:
+              container_type: none
+              bg_edge2edge: false
+              columns: 75-25
+              gutter: gx-0 gy-0
+              padding_block_start: pt-5
+              section_header: false
+              section_footer: false
+          0f26dedc-d75e-4fc9-b942-726ad8431e86:
+            parent_uuid: 3d365125-9aeb-5c7b-8386-9d75be87c1da
+            slot: col_1
+            uuid: 0f26dedc-d75e-4fc9-b942-726ad8431e86
+            component_id: block.system_breadcrumb_block
+            component_version: 0d7e961dd03aa710
+            inputs:
+              label: Breadcrumbs
+              label_display: '0'
+          3a03736f-5115-5ea9-8a28-b050a9bdef05:
+            parent_uuid: 3d365125-9aeb-5c7b-8386-9d75be87c1da
+            slot: col_1
+            uuid: 3a03736f-5115-5ea9-8a28-b050a9bdef05
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-2
+          12f585e3-f476-48b1-a7d2-16614ec08489:
+            parent_uuid: 3d365125-9aeb-5c7b-8386-9d75be87c1da
+            slot: col_1
+            uuid: 12f585e3-f476-48b1-a7d2-16614ec08489
+            component_id: sdc.vartheme_bs5.heading
+            component_version: 8e12122e59730e0c
+            inputs:
+              heading_text:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝title␞␟value
+              level: 1
+              text_size: h2
+          ec77c68b-4954-57cc-b09a-c36c9d00be29:
+            parent_uuid: 3d365125-9aeb-5c7b-8386-9d75be87c1da
+            slot: col_1
+            uuid: ec77c68b-4954-57cc-b09a-c36c9d00be29
+            component_id: sdc.vartheme_bs5.group
+            component_version: aef7f7b22127c944
+            inputs:
+              direction: horizontal
+              align_items: align-items-center
+              gap: gap-3
+              padding_block_start: pt-3
+              padding_block_end: pb-2
+          1a87765a-fb43-4623-b661-2c93b0a6d05d:
+            parent_uuid: ec77c68b-4954-57cc-b09a-c36c9d00be29
+            slot: content
+            uuid: 1a87765a-fb43-4623-b661-2c93b0a6d05d
+            component_id: sdc.vartheme_bs5.date
+            component_version: 3eae6f5d223f6bda
+            inputs:
+              date:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝created␞␟value
+                adapter: unix_to_date
+              size: fs-5
+          0f2e1ec5-03fc-591e-bc5e-28acd1c803e3:
+            parent_uuid: ec77c68b-4954-57cc-b09a-c36c9d00be29
+            slot: content
+            uuid: 0f2e1ec5-03fc-591e-bc5e-28acd1c803e3
+            component_id: sdc.vartheme_bs5.divider-vertical
+            component_version: 2996f0a411d662bc
+            inputs:
+              margin_start: ms-0
+              margin_end: me-0
+          dec9ea2f-a751-508e-9d55-1a0012e01c48:
+            parent_uuid: ec77c68b-4954-57cc-b09a-c36c9d00be29
+            slot: content
+            uuid: dec9ea2f-a751-508e-9d55-1a0012e01c48
+            component_id: sdc.vartheme_bs5.taxonomy
+            component_version: 4847ad9c11a690a1
+            inputs:
+              label:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝field_blog_categories␞0␟entity␜␜entity:taxonomy_term:blog_categories␝name␞␟value
+          774714fd-ddd4-410f-9047-134d0ba86823:
+            uuid: 774714fd-ddd4-410f-9047-134d0ba86823
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-4
+          02a93dcf-d3fa-4718-b7ef-5a019d0a66b9:
+            uuid: 02a93dcf-d3fa-4718-b7ef-5a019d0a66b9
+            component_id: sdc.vartheme_bs5.image
+            component_version: 20b07c548b4cf729
+            inputs:
+              media:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝field_featured_image␞␟entity␜␜entity:media:image␝field_media_image␞␟{src↠src_with_alternate_widths,alt↠alt,width↠width,height↠height}
+              target: self
+              ratio: ratio-16x9
+              width: w-100
+              rounded: rounded-2
+              loading: lazy
+          14cca4e1-08cd-455d-abfb-2f398e14a6a1:
+            uuid: 14cca4e1-08cd-455d-abfb-2f398e14a6a1
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-4
+          7dff0181-d5ea-417e-a49d-9f4a2faa29b6:
+            uuid: 7dff0181-d5ea-417e-a49d-9f4a2faa29b6
+            component_id: sdc.vartheme_bs5.share
+            component_version: 24d3cc5800d6bb4f
+            inputs:
+              heading: Share
+              display_title: true
+              alignment: end
+              orientation: vertical
+              native_share: false
+              placement: rail-end
+              url:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝menu_link␞␟entity␜␜entity:menu_link_content␝link␞␟title
+              share_title:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝title␞␟value
+          cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc:
+            uuid: cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc
+            component_id: sdc.vartheme_bs5.section
+            component_version: bd91585dac322c97
+            inputs:
+              container_type: none
+              bg_edge2edge: false
+              columns: '67'
+              text_color: text-muted
+              section_header: false
+              section_footer: false
+          3cd84d95-0b0c-4fa1-bc29-a1a5a941f076:
+            parent_uuid: cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc
+            slot: col_1
+            uuid: 3cd84d95-0b0c-4fa1-bc29-a1a5a941f076
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-4
+          eb3e968b-08ca-456a-853f-7a62ca1abee3:
+            parent_uuid: cf1edb93-6c5a-4233-ba1a-a6f7ca0558dc
+            slot: col_1
+            uuid: eb3e968b-08ca-456a-853f-7a62ca1abee3
+            component_id: sdc.vartheme_bs5.rich-text
+            component_version: 82cd1f087fd469f4
+            inputs:
+              text:
+                sourceType: entity-field
+                expression: ℹ︎␜entity:node:blog␝field_content␞␟processed
+              trim: false
+          ec5b26c4-316c-553c-8e3b-cc5dc490692e:
+            uuid: ec5b26c4-316c-553c-8e3b-cc5dc490692e
+            component_id: sdc.vartheme_bs5.section
+            component_version: bd91585dac322c97
+            inputs:
+              container_type: none
+              bg_edge2edge: false
+              columns: '100'
+              padding_block_start: pt-5
+              margin_block_start: mt-5
+              section_header: true
+              section_footer: true
+          0c617dc6-f088-51a7-b3b6-c68e6ee4fb21:
+            parent_uuid: ec5b26c4-316c-553c-8e3b-cc5dc490692e
+            slot: header_slot
+            uuid: 0c617dc6-f088-51a7-b3b6-c68e6ee4fb21
+            component_id: sdc.vartheme_bs5.heading
+            component_version: 8e12122e59730e0c
+            inputs:
+              heading_text: Related Articles
+              level: 2
+              align: text-center
+          7af6fffb-81f4-5b38-a06c-3ffee0d5f3d7:
+            parent_uuid: ec5b26c4-316c-553c-8e3b-cc5dc490692e
+            slot: col_1
+            uuid: 7af6fffb-81f4-5b38-a06c-3ffee0d5f3d7
+            component_id: block.views_block.blog-related
+            component_version: 5d315815891e706f
+            inputs:
+              label: 'Blog: Related blog posts'
+              label_display: '0'
+              views_label: ''
+              items_per_page: 3
+              exposed: []
+          55f4f0cb-5911-55f7-9a73-7694951dabc1:
+            parent_uuid: ec5b26c4-316c-553c-8e3b-cc5dc490692e
+            slot: footer_slot
+            uuid: 55f4f0cb-5911-55f7-9a73-7694951dabc1
+            component_id: sdc.vartheme_bs5.button
+            component_version: 67df02ba04292356
+            inputs:
+              label: View All Articles
+              href:
+                uri: internal:/blog
+                options: []
+              icon: none
+              size: btn-md
+              variant: btn-primary
+              radius: rounded-1
+              disabled: false
+              icon_first: false
+              full_width: false
+              alignment: center
+              outline: true
+          9fcb9065-53a2-5ebf-aa06-26c161bc3618:
+            uuid: 9fcb9065-53a2-5ebf-aa06-26c161bc3618
+            component_id: sdc.vartheme_bs5.section
+            component_version: bd91585dac322c97
+            inputs:
+              container_type: none
+              bg_edge2edge: false
+              columns: '100'
+              margin_block_start: mt-5
+              margin_block_end: mb-5
+              padding_block_start: pt-5
+              section_header: false
+              section_footer: false
+          e5275417-267d-5291-a29c-33e63368b739:
+            parent_uuid: 9fcb9065-53a2-5ebf-aa06-26c161bc3618
+            slot: col_1
+            uuid: e5275417-267d-5291-a29c-33e63368b739
+            component_id: sdc.vartheme_bs5.card-text
+            component_version: e029fefa26d20f4f
+            inputs:
+              card_border: false
+              background_color: bg-dark
+              padded: true
+              equal_height: true
+              stretched_link: false
+              corner_style: rounded-2
+          8d9b08b8-5841-5e84-8a2b-ede8dbf34622:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: 8d9b08b8-5841-5e84-8a2b-ede8dbf34622
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-3
+          ead89a0e-27fd-582a-b9db-2832387cb8dd:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: ead89a0e-27fd-582a-b9db-2832387cb8dd
+            component_id: sdc.vartheme_bs5.heading
+            component_version: 8e12122e59730e0c
+            inputs:
+              heading_text: Kick-start Your Journey with us Today!
+              level: 2
+              align: text-center
+              text_color: text-white
+          e5d53038-e061-5244-a54d-7c892e21cd38:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: e5d53038-e061-5244-a54d-7c892e21cd38
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-1
+          81ca3692-3711-59ca-bd2b-d8bc29acd72d:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: 81ca3692-3711-59ca-bd2b-d8bc29acd72d
+            component_id: sdc.vartheme_bs5.text
+            component_version: c4ddb22de87220b3
+            inputs:
+              text:
+                value: <p class="text-align-center">Websites you build with Varbase load fast, rank well, and stay fully responsive.</p>
+                format: canvas_html_block
+              text_size: none
+              text_color: text-white
+          20533bfb-74f8-5c60-802b-9e2e47ed7e06:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: 20533bfb-74f8-5c60-802b-9e2e47ed7e06
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-2
+          5dc829ad-a6b3-57cb-8562-1acb5aa6f9bd:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: 5dc829ad-a6b3-57cb-8562-1acb5aa6f9bd
+            component_id: sdc.vartheme_bs5.button
+            component_version: 67df02ba04292356
+            inputs:
+              label: Contact Us
+              href:
+                uri: internal:/contact-us
+                options: []
+              icon: none
+              size: btn-md
+              variant: btn-primary
+              radius: rounded-1
+              disabled: false
+              icon_first: false
+              full_width: false
+              alignment: center
+              outline: false
+          3dca71fd-f479-5a81-a2e0-5f80060e3ed2:
+            parent_uuid: e5275417-267d-5291-a29c-33e63368b739
+            slot: content
+            uuid: 3dca71fd-f479-5a81-a2e0-5f80060e3ed2
+            component_id: sdc.vartheme_bs5.spacer
+            component_version: 80de1b3919d08f87
+            inputs:
+              size: py-3
     # Brand kit: config/canvas.color.* ships the Bootstrap 5.3 colours with
     # Bootstrap's own variable names and the theme's values, so a fresh site
     # looks as before. The theme loads the brand kit after its own CSS. This
@@ -311,6 +641,15 @@ config:
             .link-dark.link-dark:hover, .link-dark.link-dark:focus { color: color-mix(in srgb, color-mix(in srgb, var(--bs-dark, #001d38) 80%, var(--kit-dark-mix)) calc(var(--bs-link-opacity, 1) * 100%), transparent) !important; text-decoration-color: color-mix(in srgb, color-mix(in srgb, var(--bs-dark, #001d38) 80%, var(--kit-dark-mix)) calc(var(--bs-link-underline-opacity, 1) * 100%), transparent) !important; }
           }
         css.compiled: *brand_kit_css
+    # Visitors see the categories of the blog posts.
+    user.role.anonymous:
+      grantPermissions:
+        - 'view terms in blog_categories'
+        - 'view term names in blog_categories'
+    user.role.authenticated:
+      grantPermissions:
+        - 'view terms in blog_categories'
+        - 'view term names in blog_categories'
     user.role.content_editor:
       grantPermissions:
         - 'administer brand kit'
