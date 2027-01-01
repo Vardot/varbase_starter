@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.20] - 2027-01-01
+### Added
+- Blog posts show their category, related articles and a card with a link to the contact page
+  ([#3639443](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639443)).
+
+### Fixed
+- Follow the approved design on all pages, in the header, the footer and the brand kit. Existing sites keep
+  their pages
+  ([#3639443](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639443)).
+- Accessibility: a clear focus ring on links and buttons, a hero slider that waits for the visitor, and
+  names for menus and links
+  ([#3650624](https://www.drupal.org/i/3650624)).
+- Page banners: the picture is dark under the text, so the text can be read
+  ([#3639441](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639441)).
+- Header: logo and main menu on one line
+  ([#3639442](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639442)).
+
+### Changed
+- Require Vartheme BS5 5.0.23, Varbase Blog Base 1.0.5 and Varbase Demo Content 1.0.3.
+
 ## [1.0.19] - 2026-12-30
 ### Added
 - Support languages that are written from right to left, such as Arabic and Hebrew, in every component
@@ -394,7 +414,8 @@ Use 1.0.0-rc2 instead.
 ### Added
 - Initial release of the Varbase Starter recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.19...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.20...1.0.x
+[1.0.20]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.19...1.0.20
 [1.0.19]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.18...1.0.19
 [1.0.18]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.17...1.0.18
 [1.0.17]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.16...1.0.17
