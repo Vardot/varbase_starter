@@ -39,6 +39,20 @@ Feature: Frontend Pages - Homepage
       And I should see "Multilingual"
 
   @check @local @development @staging @production
+  Scenario: Check that "View All Features" shows all features of the homepage
+    Given I am an anonymous user
+     When I go to homepage
+      And wait
+      And I click "View All Features"
+      And wait
+     Then the path should be "/features"
+      And I should see "AI Integration"
+      And I should see "Responsive Design"
+      And I should see "Multilingual"
+      And I should see "Enterprise Security"
+      And I should see "Accessibility"
+
+  @check @local @development @staging @production
   Scenario: Check that the homepage has the statistics section
     Given I am an anonymous user
      When I go to homepage

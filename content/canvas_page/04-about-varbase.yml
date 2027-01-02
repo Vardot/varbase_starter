@@ -38,6 +38,12 @@ default:
   title:
     -
       value: 'About Varbase'
+  description:
+    -
+      value: 'Varbase is an enterprise Drupal distribution by Vardot. Learn whom it helps, what it does for your project, and how to get support.'
+  image:
+    -
+      entity: 765511dc-95e1-4f1b-8b93-f1f058ab0bef
   components:
     -
       uuid: bc907f33-472e-4721-8f9d-443eb6aec796
@@ -823,4 +829,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

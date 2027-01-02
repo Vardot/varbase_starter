@@ -12,6 +12,6 @@ FEATURES="tests/features/08-content-homepage/**/*.feature" ddev yarn test:chromi
 
 | Feature file | Description | Scenarios |
 | --- | --- | --- |
-| `08-01-homepage.feature` | Frontend Pages - Homepage | 8 |
+| `08-01-homepage.feature` | Frontend Pages - Homepage | 9 |
 
-**Total: 8 scenarios across 1 feature file.**
+**Total: 9 scenarios across 1 feature file.**

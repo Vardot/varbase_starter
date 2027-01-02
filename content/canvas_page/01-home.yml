@@ -40,13 +40,19 @@ default:
   title:
     -
       value: Home
+  description:
+    -
+      value: 'Build fast, secure, and accessible websites with Varbase, the enterprise-ready Drupal distribution. See its features and the latest articles.'
+  image:
+    -
+      entity: 8e1ac1f0-8fa9-470d-ad15-6e9f7f0e38b6
   components:
     -
       uuid: 2a2b0907-9ac7-4707-aab3-c4c1b7b4a3dd
       component_id: sdc.vartheme_bs5.heading
       inputs:
         level: 1
-        heading_text: 'Varbase Starter'
+        heading_text: Home
     -
       uuid: a34efb95-9572-4451-92ba-0ea843c05b8c
       component_id: sdc.vartheme_bs5.section
@@ -661,7 +667,7 @@ default:
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
-          value: '<p>Varbase comes with top security standards for an enterprise-security level website. You will find Password Policy, Security Review, Security Kit, and Username Enumeration Prevention are installed and configured to secure your site. Honeypot is also being used to lock your forms from spam bots.</p>'
+          value: '<p>Varbase comes with top security standards for an enterprise-security level website. You will find Password Policy, Security Kit, and Username Enumeration Prevention are installed and configured to secure your site. Honeypot is also being used to lock your forms from spam bots.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
@@ -812,4 +818,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

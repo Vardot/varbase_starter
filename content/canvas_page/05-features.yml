@@ -8,6 +8,10 @@ _meta:
     765511dc-95e1-4f1b-8b93-f1f058ab0bef: media
     c6afd163-0a47-48e1-84d1-7893dd11cc79: file
     5720b791-3bc4-4bdb-925c-461432d7ad83: media
+    3bef5ee9-daa4-5584-a37c-7dc22bc78997: file
+    29e1d4c3-4817-5921-972d-0a276e6f9b19: media
+    9adc6fbf-e17a-5869-ad75-1b65f09b106c: file
+    4636b88f-f27b-502e-8f04-257ae082a013: media
     e1261c3b-599d-58fc-9838-1c81975802a3: file
     1955c46d-6f86-50a7-880a-fa8d434c5abb: media
     b9309646-f2ca-5c0d-8f2b-6e99da354e87: file
@@ -30,6 +34,12 @@ default:
   title:
     -
       value: Features
+  description:
+    -
+      value: 'What you get with Varbase: AI integration, responsive design, multilingual content, enterprise security, accessibility, and regular releases.'
+  image:
+    -
+      entity: 765511dc-95e1-4f1b-8b93-f1f058ab0bef
   components:
     -
       uuid: f7af211e-ef13-405b-8f78-5a018e5d7556
@@ -147,10 +157,131 @@ default:
       component_id: sdc.vartheme_bs5.text
       inputs:
         text:
-          value: '<p>Varbase comes with top security standards for an enterprise-security level website. You will find Password Policy, Security Review, Security Kit, and Username Enumeration Prevention are installed and configured to secure your site. Honeypot is also being used to lock your forms from spam bots.</p>'
+          value: '<p>Varbase comes with top security standards for an enterprise-security level website. You will find Password Policy, Security Kit, and Username Enumeration Prevention are installed and configured to secure your site. Honeypot is also being used to lock your forms from spam bots.</p>'
           format: canvas_html_block
         text_size: none
         text_color: text-body
+    -
+      uuid: 46f42c2c-da9b-4d62-a343-47eb517af98b
+      component_id: sdc.vartheme_bs5.section
+      inputs:
+        vertical_alignment: align-items-stretch
+        bg_edge2edge: true
+        section_footer: false
+        section_header: false
+        padding_block_end: pb-4
+        padding_block_start: pt-0
+        container_type: container
+        aos_once: false
+        columns: 50-50
+        gutter: 'gx-4 gy-4'
+        margin_block_start: mt-5
+    -
+      parent_uuid: 46f42c2c-da9b-4d62-a343-47eb517af98b
+      slot: header_slot
+      uuid: b1a187ea-8217-4dcc-a829-a71b99213bd8
+      component_id: sdc.vartheme_bs5.heading
+      inputs:
+        level: 2
+        heading_text: 'What you get out of the box'
+    -
+      parent_uuid: 46f42c2c-da9b-4d62-a343-47eb517af98b
+      slot: col_1
+      uuid: 5469a282-01fe-48f5-aa67-2a0e9768306a
+      component_id: sdc.vartheme_bs5.card-text
+      inputs:
+        card_border: false
+        padded: true
+        equal_height: true
+        stretched_link: false
+        background_color: bg-secondary-subtle
+        corner_style: rounded-2
+        icon_image:
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 29e1d4c3-4817-5921-972d-0a276e6f9b19
+            target_type: media
+    -
+      parent_uuid: 5469a282-01fe-48f5-aa67-2a0e9768306a
+      slot: content
+      uuid: fcbef26f-8369-4489-a2e8-5f0fe7733ddf
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-4
+    -
+      parent_uuid: 5469a282-01fe-48f5-aa67-2a0e9768306a
+      slot: content
+      uuid: a4e49cfc-da67-4aed-ba86-696772ed821e
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: 5469a282-01fe-48f5-aa67-2a0e9768306a
+      slot: content
+      uuid: 23f78669-cc72-435f-b799-55422f9e8097
+      component_id: sdc.vartheme_bs5.heading
+      inputs:
+        level: 3
+        heading_text: 'AI Integration'
+    -
+      parent_uuid: 5469a282-01fe-48f5-aa67-2a0e9768306a
+      slot: content
+      uuid: 5d4f7c81-23b1-4be0-ab1a-d0a4d8859220
+      component_id: sdc.vartheme_bs5.text
+      inputs:
+        text:
+          value: '<p>Optional AI recipes add content and workflow automation, like alt text and tagging.</p>'
+          format: canvas_html_block
+        text_size: fs-5
+        text_color: text-subtle-text
+    -
+      parent_uuid: 46f42c2c-da9b-4d62-a343-47eb517af98b
+      slot: col_2
+      uuid: b419bea7-602e-43d9-a951-911906ee1fb3
+      component_id: sdc.vartheme_bs5.card-text
+      inputs:
+        card_border: false
+        padded: true
+        equal_height: true
+        stretched_link: false
+        background_color: bg-secondary-subtle
+        corner_style: rounded-2
+        icon_image:
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 4636b88f-f27b-502e-8f04-257ae082a013
+            target_type: media
+    -
+      parent_uuid: b419bea7-602e-43d9-a951-911906ee1fb3
+      slot: content
+      uuid: f59954a3-960f-43ae-a415-2416bdfb33fa
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-4
+    -
+      parent_uuid: b419bea7-602e-43d9-a951-911906ee1fb3
+      slot: content
+      uuid: a1228a57-082f-4126-a19b-4ec2fe7bff46
+      component_id: sdc.vartheme_bs5.spacer
+      inputs:
+        size: py-2
+    -
+      parent_uuid: b419bea7-602e-43d9-a951-911906ee1fb3
+      slot: content
+      uuid: 0570f0f9-7d2e-4589-841a-a80741311290
+      component_id: sdc.vartheme_bs5.heading
+      inputs:
+        level: 3
+        heading_text: 'Responsive Design'
+    -
+      parent_uuid: b419bea7-602e-43d9-a951-911906ee1fb3
+      slot: content
+      uuid: 9aecce6d-1c12-444d-9aef-836369a6d419
+      component_id: sdc.vartheme_bs5.text
+      inputs:
+        text:
+          value: '<p>A mobile-first, responsive theme that adapts to every screen size.</p>'
+          format: canvas_html_block
+        text_size: fs-5
+        text_color: text-subtle-text
     -
       uuid: 0d26b7d5-55e1-4a2e-97a0-b64b8b131b82
       component_id: sdc.vartheme_bs5.section
@@ -165,16 +296,7 @@ default:
         aos_once: false
         columns: 33-33-33
         gutter: 'gx-4 gy-4'
-        margin_block_start: mt-5
         margin_block_end: mb-5
-    -
-      parent_uuid: 0d26b7d5-55e1-4a2e-97a0-b64b8b131b82
-      slot: header_slot
-      uuid: b1a187ea-8217-4dcc-a829-a71b99213bd8
-      component_id: sdc.vartheme_bs5.heading
-      inputs:
-        level: 2
-        heading_text: 'What you get out of the box'
     -
       parent_uuid: 0d26b7d5-55e1-4a2e-97a0-b64b8b131b82
       slot: col_1
@@ -557,4 +679,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

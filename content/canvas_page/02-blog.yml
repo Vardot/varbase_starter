@@ -22,6 +22,12 @@ default:
   title:
     -
       value: Blog
+  description:
+    -
+      value: 'Insights, updates, and stories from the Varbase team: how to build, design, secure, and speed up websites with Varbase and Drupal.'
+  image:
+    -
+      entity: 96101fa7-b093-4238-9259-38f22da6fa9c
   components:
     -
       uuid: cc1ea7d0-48fc-4714-bc08-e4430b4bdc42
@@ -284,4 +290,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'

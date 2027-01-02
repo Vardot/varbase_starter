@@ -22,6 +22,12 @@ default:
   title:
     -
       value: 'Contact Us'
+  description:
+    -
+      value: 'Ask a question or tell us about your project. Contact the Varbase team by form or phone.'
+  image:
+    -
+      entity: 65af2f45-8bb9-4c0c-b2fd-9dae1e4ff1c9
   components:
     -
       uuid: 4e770ae1-c57d-48cd-905f-f806ac1e7732
@@ -343,4 +349,4 @@ default:
       value: true
   metatags:
     -
-      value: '{"canonical_url":"[canvas_page:url]","description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
+      value: '{"description":"[canvas_page:description]","image_src":"[canvas_page:image:entity:field_media_image:entity:url]","title":"[canvas_page:title] | [site:name]"}'
