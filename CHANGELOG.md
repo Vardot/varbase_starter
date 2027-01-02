@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.21] - 2027-01-02
+### Fixed
+- Add descriptions and pictures for sharing to the main pages, and all features to the Features page
+  ([#3639445](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639445)).
+- Main pages are found in the search, and a Site Admin may edit the brand kit
+  ([#3639446](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639446)).
+
+### Changed
+- Require the version of Varbase E2E that the tests need
+  ([#3639447](https://git.drupalcode.org/project/varbase_starter/-/work_items/3639447)).
+- Require the newest releases of the Varbase recipes and the theme.
+
 ## [1.0.20] - 2027-01-01
 ### Added
 - Blog posts show their category, related articles and a card with a link to the contact page
@@ -414,7 +426,8 @@ Use 1.0.0-rc2 instead.
 ### Added
 - Initial release of the Varbase Starter recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.20...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.21...1.0.x
+[1.0.21]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.20...1.0.21
 [1.0.20]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.19...1.0.20
 [1.0.19]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.18...1.0.19
 [1.0.18]: https://git.drupalcode.org/project/varbase_starter/-/compare/1.0.17...1.0.18
