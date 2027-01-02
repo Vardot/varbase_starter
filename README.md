@@ -57,7 +57,7 @@ vendor/bin/drush site:install recipes/varbase_starter \
 
 ## Brand kit
 
-Content editors and content admins can restyle the whole site from Canvas > Brand kit.
+Content editors, content admins and site admins can restyle the whole site from Canvas > Brand kit.
 The palette is the Bootstrap 5.3 colour set under Bootstrap's own names: the eight theme
 colours (`--bs-primary` to `--bs-dark`) and the root colours (`--bs-body-color`,
 `--bs-body-bg`, `--bs-link-color`, `--bs-border-color` and the rest), plus Bootstrap's named

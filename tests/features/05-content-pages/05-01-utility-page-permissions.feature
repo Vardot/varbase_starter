@@ -54,3 +54,6 @@ Feature: Content Structure - Utility Page
      Then I should see "Create Utility page"
       And I should see "Title"
       And I should see "Content"
+      And I should see "Search Engine Optimization (SEO) Information"
+      And the option "Published" should be selected within the select element "[name='publish_state']"
+      And the option "Archived / Unpublished" should be selected within the select element "[name='unpublish_state']"

@@ -20,6 +20,17 @@ Feature: Frontend Webform - Messages of the contact form
       And "[name='name[first]']" should be focused within 5 seconds
       And "[name='name[first]']" should be in the viewport
 
+  # The country code is part of the number: it comes back with the form.
+  @check @local @development
+  Scenario: The phone number keeps its country code after an error at another field
+    Given I am an anonymous user
+     When I go to "/contact-us"
+      And wait
+      And I fill in the international phone number with "+442079460958"
+      And I press "Submit Form"
+     Then ".invalid-feedback" should have a count of 8 within 20 seconds
+      And ".iti__selected-dial-code" should have text "+44"
+
   # The thank-you text stands in the place of the form, below the start of the page.
   # The placeholder names the email field, as the newsletter form has an "Email" too.
   @check @local @development

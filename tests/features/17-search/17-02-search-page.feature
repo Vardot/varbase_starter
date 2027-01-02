@@ -33,6 +33,14 @@ Feature: Search - The search page
       And I should see "The terms that govern the use of this website and the services offered through it."
       And I should not see "Intellectual property"
 
+  # The main pages are Canvas pages, listed with the same card.
+  @check @local @development @staging @production
+  Scenario: Check the search finds a main page of the site
+    Given I am an anonymous user
+     When I go to "/search?keywords=contact"
+     Then ".view-display-id-results_block .views-row:first-child .card h3" should have text "Contact Us"
+      And ".view-display-id-results_block .views-row:first-child a.stretched-link[href='/contact-us']" should have a count of 1
+
   @check @local @development @staging @production
   Scenario: Check the filter rail lists Tags, then Content type, then Date Published
     Given I am an anonymous user
@@ -126,6 +134,8 @@ Feature: Search - The search page
       And "#views-exposed-form-search-results-block input[name='keywords']" should have value ""
       And ".view-display-id-results_block .views-row" should have a count of 0
       And I should see "Enter a keyword to search the site."
+      And "main h2:visible:text-is('Tags')" should have a count of 0
+      And "main h2:visible:text-is('Content Type')" should have a count of 0
       And I should not see "Page not found"
 
   @check @local @development @staging @production
